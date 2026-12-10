@@ -1,0 +1,12 @@
+{
+ "id": "2026-12-10-pm2",
+ "kind": "trading",
+ "topic": "Liquidity sweep of equal lows (sweep_up) - wait for sweep + CHoCH before entry",
+ "tag": "XAUUSD  •  SMC",
+ "scenes": [
+  {"type":"hook","lines":["Equal Lows खाली SL?","तुमचा SL कोण घेतो?"],"sub":"Har baar SL hit hoke market upar kyun jaata hai?","voice":"हर बार आपका स्टॉप लॉस हिट होकर मार्केट ऊपर क्यों जाता है?"},
+  {"type":"chart","pattern":"sweep_up","title":"Liquidity Sweep","sub":"Gold M15 • example","note":"Sweep नंतर CHoCH ची वाट बघा","labels":{"level":"Equal Lows","sweep":"Sweep","choch":"CHoCH"},"voice":"इक्वल लोज़ के नीचे सबके स्टॉप लॉस होते हैं. मार्केट पहले वो लिक्विडिटी लेता है."},
+  {"type":"points","title":"Sweep Rules","points":["Equal lows = liquidity pool","Wick खाली जाऊन परत वर","CHoCH confirm झाल्यावरच entry","SL sweep low च्या खाली"],"voice":"स्वीप के बाद सी एच ओ सी एच कन्फर्म हो, तभी एंट्री सोचो. स्टॉप लॉस स्वीप लो के नीचे."},
+  {"type":"cta","line1":"Follow @tradar_akshay","line2":"रोज Gold SMC lessons","line3":"AI Agent signals: algoattrading.com","button":"FOLLOW करा","voice":"ऐसे और गोल्ड लेसन के लिए फॉलो करो ट्रेडर अक्षय."}
+ ]
+}
