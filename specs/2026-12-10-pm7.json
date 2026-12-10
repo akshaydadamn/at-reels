@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-10-pm7",
+ "kind": "trading",
+ "topic": "Revenge trading after an SL hit - daily loss limit, walk-away rule, journal before next trade",
+ "tag": "XAUUSD  •  MINDSET",
+ "scenes": [
+  {"type":"hook","lines":["SL hit झाला?","लगेच दुसरा trade?"],"sub":"Loss recover karne ki jaldi = Revenge Trading","voice":"स्टॉप लॉस हिट हुआ और तुरंत दूसरी एंट्री? यही रिवेंज ट्रेडिंग है."},
+  {"type":"points","title":"Revenge Trading","points":["Lot size double करणे","Setup नसताना entry","SL काढून टाकणे","Loss चा राग market वर"],"voice":"मैंने भी गलती की है. लॉट डबल, बिना सेटअप एंट्री, और स्टॉप लॉस हटाना."},
+  {"type":"points","title":"माझे Rules","points":["2 SL = आज trading बंद","Screen बंद, 30 min break","Journal मध्ये loss लिहा","उद्या fresh plan + same lot"],"voice":"अब मेरा नियम सिंपल है. दो स्टॉप लॉस हुए, तो उस दिन ट्रेडिंग बंद."},
+  {"type":"points","title":"लक्षात ठेवा","points":["Market उद्या पण असेल","Capital वाचवणे = पहिला job","एक loss ≠ खराब trader"],"voice":"मार्केट कल भी खुलेगा. पहले अपना कैपिटल बचाओ, फिर अगला सेटअप."},
+  {"type":"cta","line1":"Follow @tradar_akshay","line2":"रोज Gold + Mindset lessons","line3":"AI Agent signals: algoattrading.com","button":"FOLLOW करा","voice":"ऐसे और ट्रेडिंग लेसन के लिए फॉलो करो ट्रेडर अक्षय."}
+ ]
+}
