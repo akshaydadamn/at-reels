@@ -18,7 +18,8 @@ Language: on-screen text is a Marathi + Hindi mix, and the voiceover is Hindi (A
 2. Write `specs/<YYYY-MM-DD>-<slot>.json`, choosing a topic NOT already in `posted.json`
 3. `python3 engine/engine.py specs/<id>.json reels/<id>.mp4`
 4. Commit and push. Wait about 90 seconds for Pages to deploy, then post with Windsor `create_video_post` (`is_ai_generated: true`)
-5. Add the entry to `posted.json`. Delete reels older than 7 days from `reels/`.
+4b. Upload the same URL to YouTube as a Short with Windsor `upload_video` (connector `youtube`, account `177575`, public, `made_for_kids: false`, category `27`, title ending in `#Shorts`)
+5. Add the entry to `posted.json` (with `media_id` and `youtube_id`). Delete reels older than 7 days from `reels/`.
 
 ## Spec format
 ```json
