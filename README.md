@@ -14,7 +14,12 @@ Videos in `reels/` are served by GitHub Pages at
 Language: on-screen text is a Marathi + Hindi mix, and the voiceover is Hindi (AI voice, Devanagari text).
 
 ## How a run works
-1. `pip install --break-system-packages -q piper-tts` (the voice model downloads to `.voices/` on first use)
+0. **Akshay's voice (required):** attach the PRIVATE repo `akshaydadamn/at-voice` (add_repo, read access) and clone it NEXT TO this repo (`../at-voice`).
+   Then run `sh engine/setup_voice.sh` (5-10 min, installs Chatterbox) and `export` the two lines it prints
+   (`REEL_CLONE_PY`, `REEL_VOICE_REF`). The engine prints `voice: owner clone` when the clone is used; if it prints
+   `CLONE FAILED` it falls back to the stock AI voice. Fix the setup and render again before posting. Rendering with the clone takes about 6 minutes.
+   Never copy anything from at-voice into this public repo.
+1. `pip install --break-system-packages -q piper-tts` (stock fallback voice; the model downloads to `.voices/` on first use)
 2. Write `specs/<YYYY-MM-DD>-<slot>.json`, choosing a topic NOT already in `posted.json`
 3. `python3 engine/engine.py specs/<id>.json reels/<id>.mp4`
 4. Commit and push. Wait about 90 seconds for Pages to deploy, then post with Windsor `create_video_post` (`is_ai_generated: true`)
