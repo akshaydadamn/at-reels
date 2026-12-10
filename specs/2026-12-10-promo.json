@@ -1,0 +1,12 @@
+{
+ "id": "2026-12-10-promo",
+ "kind": "promo",
+ "topic": "AI Agent intro - what it does",
+ "tag": "AI AGENT  •  SIGNALS",
+ "scenes": [
+  {"type":"hook","lines":["Chart बघून थकलात?","AI Agent तुमच्यासाठी बघतो"],"sub":"Chart dekh dekh ke thak gaye?","voice":"चार्ट देख देख के थक गए? अब ए आई एजेंट आपके लिए मार्केट देखता है."},
+  {"type":"points","title":"AT Trading AI Agent","points":["Gold, BTC, ETH, Oil वर नजर","SMC + trend नुसार setup","Entry, SL, TP सोबत signal","MT5 EA सोबत connect"],"voice":"गोल्ड, बिटकॉइन, ईथर और ऑयल पर चौबीस घंटे नज़र. एस एम सी और ट्रेंड के हिसाब से सेटअप, एंट्री, स्टॉप लॉस और टारगेट के साथ."},
+  {"type":"signal","title":"Signal असा दिसतो","card":{"symbol":"XAUUSD","side":"BUY","rows":[["Entry","Zone वर"],["SL","Fixed risk"],["TP","1:2 RR"]]},"voice":"सिग्नल ऐसा दिखता है. एंट्री, स्टॉप लॉस और टारगेट, सब साफ़ साफ़. रिस्क हमेशा फिक्स."},
+  {"type":"cta","line1":"algoattrading.com","line2":"AI Agent signals • Gold / BTC / ETH / Oil","line3":"Follow @tradar_akshay","button":"आजच बघा","voice":"ए आई एजेंट देखने के लिए विज़िट करो अल्गो ए टी ट्रेडिंग डॉट कॉम. और फॉलो करो ट्रेडर अक्षय."}
+ ]
+}

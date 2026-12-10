@@ -1,2 +1,42 @@
 # at-reels
-Instagram reels for @tradar_akshay (auto generated)
+
+Auto-generated Instagram reels for **@tradar_akshay** (AT Trading / algoattrading.com).
+Videos in `reels/` are served by GitHub Pages at
+`https://akshaydadamn.github.io/at-reels/reels/<file>.mp4`, and Instagram fetches them from there.
+
+## Daily plan (IST)
+| Slot | Type | 
+|---|---|
+| 9 AM | `promo`: AT Trading AI Agent / algoattrading.com |
+| 2 PM | `trading`: Gold SMC/ICT concept |
+| 7 PM | `trading`: Gold SMC/ICT concept / market habit / risk rule |
+
+Language: on-screen text is a Marathi + Hindi mix, and the voiceover is Hindi (AI voice, Devanagari text).
+
+## How a run works
+1. `pip install --break-system-packages -q piper-tts` (the voice model downloads to `.voices/` on first use)
+2. Write `specs/<YYYY-MM-DD>-<slot>.json`, choosing a topic NOT already in `posted.json`
+3. `python3 engine/engine.py specs/<id>.json reels/<id>.mp4`
+4. Commit and push. Wait about 90 seconds for Pages to deploy, then post with Windsor `create_video_post` (`is_ai_generated: true`)
+5. Add the entry to `posted.json`. Delete reels older than 7 days from `reels/`.
+
+## Spec format
+```json
+{"id":"2026-12-10-pm2","kind":"trading","topic":"short unique topic","tag":"XAUUSD  •  SMC",
+ "scenes":[
+  {"type":"hook","lines":["Marathi line","second line"],"sub":"Hinglish line","voice":"हिंदी वॉइस लाइन"},
+  {"type":"chart","pattern":"sweep_up","title":"...","sub":"...","note":"short pill text","labels":{"level":"Equal Lows"},"voice":"..."},
+  {"type":"points","title":"Rules","points":["...","...","..."],"voice":"..."},
+  {"type":"signal","title":"...","card":{"symbol":"XAUUSD","side":"BUY","rows":[["Entry","..."],["SL","..."],["TP","..."]]},"voice":"..."},
+  {"type":"cta","line1":"Follow @tradar_akshay","line2":"...","line3":"AI Agent signals: algoattrading.com","button":"FOLLOW करा","voice":"..."}
+ ]}
+```
+Chart patterns: `sweep_up/down`, `fvg_up/down`, `ob_up/down`, `bos_up/down`, `breakout_up/down`.
+Label keys: `level, sweep, choch, fvg, ob, tap, bos, range, retest`.
+Write voice lines in Devanagari Hindi, and spell English terms phonetically (स्टॉप लॉस, एंट्री).
+Keep each voice line under about 6 seconds.
+
+## Content rules
+- Educational only. No profit or return promises, no "guaranteed", no fake results or P&L.
+- Signal cards show a sample format only ("Sample format - not a trade call").
+- Caption must end with: `Educational only. Not financial advice.`
