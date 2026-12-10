@@ -55,7 +55,27 @@ def tts(text, out):
                    check=True, capture_output=True)
     d = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out],
                              capture_output=True, text=True).stdout)
-    return d / 1.04  # audio.py speeds voice by 1.04
+    return d / 1.04  # audio.py speeds the stock AI voice by 1.04
+
+def dur(p):
+    return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p],
+                                capture_output=True, text=True).stdout)
+
+def clone_all(scenes, tmp):
+    """Owner's cloned voice (REEL_CLONE_PY + REEL_VOICE_REF set). Returns {scene_index: (wav, seconds)}; {} = fall back to stock voice."""
+    py, ref = os.environ.get("REEL_CLONE_PY"), os.environ.get("REEL_VOICE_REF")
+    if not (py and ref and os.path.exists(ref)):
+        os.environ["REEL_VOICE_FX"] = "ai"; return {}
+    idx = [k for k, sc in enumerate(scenes) if sc.get("voice")]
+    lj = os.path.join(tmp, "lines.json"); json.dump([scenes[k]["voice"] for k in idx], open(lj, "w"), ensure_ascii=False)
+    r = subprocess.run([py, os.path.join(HERE, "clone.py"), ref, lj, os.path.join(tmp, "c")], capture_output=True, text=True)
+    out = {}
+    for j, k in enumerate(idx):
+        p = os.path.join(tmp, f"c_{j}.wav")
+        if not os.path.exists(p):
+            print("CLONE FAILED, using stock voice:", r.stderr[-800:]); os.environ["REEL_VOICE_FX"] = "ai"; return {}
+        out[k] = (p, dur(p))
+    os.environ["REEL_VOICE_FX"] = "own"; print("voice: owner clone"); return out
 
 # ------------------------------------------------------------------ chart patterns
 def make_pattern(kind, seed):
@@ -260,10 +280,13 @@ def scene_frame(img, d, sc, tl, dur, ctx):
 def build(spec, out):
     tmp = tempfile.mkdtemp()
     scenes = spec["scenes"]; plan_v = []; plan_s = []; t0 = 0.0
+    cloned = clone_all(scenes, tmp)
     for k, sc in enumerate(scenes):
         vd = 0
         if sc.get("voice"):
-            vp = os.path.join(tmp, f"v{k}.wav"); vd = tts(sc["voice"], vp); plan_v.append([t0 + 0.35, vp])
+            if k in cloned: vp, vd = cloned[k]
+            else: vp = os.path.join(tmp, f"v{k}.wav"); vd = tts(sc["voice"], vp)
+            plan_v.append([t0 + 0.35, vp])
         dur = max(sc.get("min", 3.0), vd + 1.0)
         if sc["type"] == "cta": dur = max(dur, 4.5)
         sc["_t0"] = t0; sc["_dur"] = dur

@@ -14,11 +14,14 @@ def load(path):
                          capture_output=True, check=True).stdout
     return np.frombuffer(raw, np.float32).copy()
 
+import os
+# "ai" = deepen + speed the stock AI voice; "own" = keep the owner's cloned voice natural (only EQ/comp/room)
+FX_PRE = "asetrate=22050*0.96,aresample=44100,atempo=1.04," if os.environ.get("REEL_VOICE_FX", "own") == "ai" else ""
 # ---------- voice track with voice effect (EQ + compression + slight deep + room reverb)
 voice = np.zeros(n, np.float32)
 for st, p in VOICE_PLAN:
     fx = subprocess.run(["ffmpeg", "-v", "error", "-i", p, "-af",
-                         "asetrate=22050*0.96,aresample=44100,atempo=1.04,"
+                         FX_PRE +
                          "highpass=f=90,equalizer=f=180:t=q:w=1:g=3,equalizer=f=3500:t=q:w=1.2:g=4,"
                          "acompressor=threshold=-20dB:ratio=4:attack=5:release=80:makeup=3,"
                          "aecho=0.8:0.6:45|90:0.18|0.10",
