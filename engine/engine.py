@@ -264,6 +264,40 @@ def scene_frame(img, d, sc, tl, dur, ctx):
         d.ellipse((160, cy + 680, 186, cy + 706), fill=A(GREEN, a * (0.4 + 0.6 * pulse)))
         d.text((205, cy + 668), s.get("footer", "Live AI Agent • Gold / BTC / ETH / Oil"), font=F(32, "Medium"), fill=A(GREY, a))
         ctext(d, cy + 800, "Sample format - not a trade call", F(30, "Regular"), GREY, a)
+    elif typ == "product":  # product card: cover image + price + bullets (KaamKit)
+        ctext(d, 250 + slide, sc.get("title", ""), F(62), GOLD, a)
+        p = sc.get("image")
+        if p:
+            key = ("img", p)
+            if key not in ctx:
+                path = p if os.path.isabs(p) else os.path.join(HERE, "..", p)
+                im = Image.open(path).convert("RGBA"); r = 860 / im.width
+                ctx[key] = im.resize((860, int(im.height * r)))
+            im = ctx[key]; s = 0.85 + 0.15 * ease(tl / 0.6)
+            iw, ih = int(im.width * s), int(im.height * s)
+            im2 = im.resize((iw, ih)); im2.putalpha(im2.getchannel("A").point(lambda v: int(v * a)))
+            img.alpha_composite(im2, ((W - iw) // 2, 380 + int(slide)))
+            d = ImageDraw.Draw(img, "RGBA"); y = 380 + 645 + 40
+        else:
+            y = 420
+        pa = ease((tl - 0.5) / 0.4) * fout
+        price = sc.get("price", ""); mrp = sc.get("mrp", "")
+        f = F(int(96 * (1 + 0.05 * math.sin(tl * 5)))); pw = d.textlength(price, font=f)
+        fm = F(54, "Medium"); mw = d.textlength(mrp, font=fm) if mrp else 0
+        x0 = (W - pw - (mw + 40 if mrp else 0)) / 2
+        d.text((x0, y), price, font=f, fill=A(GREEN, pa))
+        if mrp:
+            mx = x0 + pw + 40; d.text((mx, y + 30), mrp, font=fm, fill=A(GREY, pa))
+            d.line((mx - 4, y + 62, mx + mw + 4, y + 62), fill=A(RED, pa), width=5)
+        y += 150
+        for i, b in enumerate(sc.get("bullets", [])[:3]):
+            bi = ease((tl - 0.9 - 0.35 * i) / 0.35) * fout
+            y = ctext(d, y, b, F(44, "Medium"), WHITE, bi)
+        if sc.get("url"):
+            ua = ease((tl - 1.6) / 0.4) * fout; f = F(50); t = sc["url"]; tw = d.textlength(t, font=f)
+            by = 1640 + 8 * math.sin(tl * 5)
+            d.rounded_rectangle(((W - tw) / 2 - 50, by, (W + tw) / 2 + 50, by + 100), 50, fill=A(GOLD, ua))
+            d.text(((W - tw) / 2, by + 18), t, font=f, fill=A(BG, ua))
     elif typ == "cta":
         s = 1 + 0.04 * math.sin(tl * 4)
         ctext(d, 520 + slide, sc.get("line1", "Follow @tradar_akshay"), F(int(70 * s)), GOLD, a)
@@ -277,7 +311,16 @@ def scene_frame(img, d, sc, tl, dur, ctx):
         d.text(((W - tw) / 2, by + 28), t, font=f, fill=A(BG, ba))
     return img
 
+def apply_theme(spec):
+    """Optional per-spec branding: {"theme": {"bg": [r,g,b], "accent": [r,g,b], "panel": [r,g,b]}}. Defaults = AT Trading."""
+    global BG, GOLD, PANEL
+    th = spec.get("theme") or {}
+    if th.get("bg"): BG = tuple(th["bg"])
+    if th.get("accent"): GOLD = tuple(th["accent"])
+    if th.get("panel"): PANEL = tuple(th["panel"])
+
 def build(spec, out):
+    apply_theme(spec)
     tmp = tempfile.mkdtemp()
     scenes = spec["scenes"]; plan_v = []; plan_s = []; t0 = 0.0
     cloned = clone_all(scenes, tmp)
@@ -306,6 +349,9 @@ def build(spec, out):
             for i in range(len(sc.get("points", []))): plan_s.append([t0 + 0.5 + i * step, "pop"])
         elif sc["type"] == "signal":
             for i in range(3): plan_s.append([t0 + 0.6 + 0.45 * i, "pop"])
+        elif sc["type"] == "product":
+            plan_s.append([t0 + 0.5, "impact"]); plan_s.append([t0 + 0.9, "ding"])
+            for i in range(len(sc.get("bullets", [])[:3])): plan_s.append([t0 + 0.9 + 0.35 * i, "pop"])
         elif sc["type"] == "cta":
             plan_s.append([t0 + 0.6, "ding"])
         t0 += dur
@@ -326,7 +372,7 @@ def build(spec, out):
             px = (k * 263 + 37) % W; py = (k * 491 + 1920 - t * (20 + k % 5 * 12)) % H; rr = 2 + k % 3
             d.ellipse((px - rr, py - rr, px + rr, py + rr), fill=GOLD + (25 + k % 4 * 10,))
         d.rectangle((0, 0, W * t / total, 10), fill=A(GOLD, 1))
-        d.text((60, 70), "AT TRADING", font=F(34), fill=A(GOLD, 1))
+        d.text((60, 70), spec.get("brand", "AT TRADING"), font=F(34), fill=A(GOLD, 1))
         d.text((60, 112), tag, font=F(28, "Medium"), fill=A(GREY, 1))
         sc = next(s for s in reversed(scenes) if s["_t0"] <= t)
         tl = t - sc["_t0"]
@@ -337,7 +383,7 @@ def build(spec, out):
                 if col == RED:
                     img = img.transform(img.size, Image.AFFINE, (1, 0, 12 * k * math.sin(t * 90), 0, 1, 8 * k * math.cos(t * 70)))
         d = ImageDraw.Draw(img, "RGBA")
-        ctext(d, 1840, "Educational only • Not financial advice", F(28, "Regular"), GREY, 1)
+        ctext(d, 1840, spec.get("footer", "Educational only • Not financial advice"), F(28, "Regular"), GREY, 1)
         ff.stdin.write(img.convert("RGB").tobytes())
     ff.stdin.close()
     if ff.wait() != 0: raise SystemExit("ffmpeg video failed")
@@ -349,7 +395,7 @@ def build(spec, out):
 
 def stills(spec, prefix):
     """render one frame from the middle of each scene for a visual check"""
-    ctx = {}; t0 = 0
+    apply_theme(spec); ctx = {}; t0 = 0
     for k, sc in enumerate(spec["scenes"]):
         img = Image.new("RGBA", (W, H), A(BG, 1)); d = ImageDraw.Draw(img, "RGBA")
         scene_frame(img, d, sc, 5.5, 6.0, ctx); img.convert("RGB").resize((360, 640)).save(f"{prefix}_{k}.png")

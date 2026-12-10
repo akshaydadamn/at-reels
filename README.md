@@ -46,3 +46,12 @@ Keep each voice line under about 6 seconds.
 - Educational only. No profit or return promises, no "guaranteed", no fake results or P&L.
 - Signal cards show a sample format only ("Sample format - not a trade call").
 - Caption must end with: `Educational only. Not financial advice.`
+
+## KaamKit reels (@kaamkit_in, kaamkit.in)
+A second brand uses the same engine. Instagram account: `kaamkit_in` (Windsor account `17841413573374989`). Slots: 9 AM and 8 PM IST.
+- Specs: `specs/kaamkit/<YYYY-MM-DD>-am.json` / `-pm.json`. History: `specs/kaamkit/posted.json` (never repeat a topic).
+- Videos: `reels/kk-<YYYY-MM-DD>-am.mp4` → `https://akshaydadamn.github.io/at-reels/reels/kk-....mp4`
+- Every KaamKit spec MUST set: `"brand":"KAAMKIT"`, `"tag":"kaamkit.in  •  Digital Kits"`, `"footer":"kaamkit.in • UPI payment • Email वर download"`, `"theme":{"bg":[14,30,52],"accent":[255,183,3],"panel":[28,50,80]}`.
+- Extra scene type `product`: `{"type":"product","title":"...","image":"assets/kaamkit/<file>.png","price":"₹99","mrp":"₹299","bullets":["..",".."],"url":"kaamkit.in","voice":"..."}`
+- Products (image file, price, MRP): Job Ready Kit (`job-ready-kit.png`, ₹99, ₹299) — 10 resume templates + 100 interview Q&A; दुकान हिशोब Excel Kit (`excel-kit.png`, ₹199, ₹499) — GST bill, stock, udhari, daily hisab, monthly report; Business AI Prompt Pack (`prompt-pack.png`, ₹149, ₹399) — 300 prompts; Starter Bundle (`starter-bundle.png`, ₹349, ₹447) — all three.
+- Content: a real problem of the buyer (job seeker, shopkeeper, small business owner) → 2-4 quick useful tips (value first) → product scene → cta (kaamkit.in, Follow @kaamkit_in). No fake reviews, fake sales counts or income promises. Prices must match the list above.
