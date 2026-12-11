@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-11-promo",
+ "kind": "promo",
+ "topic": "Why fixed risk matters even with AI Agent signals (1% risk, SL always, size from SL)",
+ "tag": "AI AGENT  •  RISK",
+ "scenes": [
+  {"type":"hook","lines":["Signal चांगला असला तरी","Risk fix नसेल तर?"],"sub":"Signal accha ho, par risk fix nahi?","voice":"सिग्नल अच्छा हो, पर रिस्क फिक्स ना हो, तो?"},
+  {"type":"points","title":"माझा Risk Rule","points":["प्रत्येक trade वर 1% risk","SL शिवाय entry नाही","Lot size SL वरून ठरवा","एका दिवसात limit ठेवा"],"voice":"मैं हर ट्रेड पर सिर्फ़ एक परसेंट रिस्क लेता हूँ. स्टॉप लॉस के बिना एंट्री नहीं."},
+  {"type":"signal","title":"Signal असा दिसतो","card":{"symbol":"XAUUSD","side":"SELL","rows":[["Entry","Zone वर"],["SL","Fixed risk"],["TP","1:2 RR"]]},"voice":"ए आई एजेंट का हर सिग्नल स्टॉप लॉस के साथ आता है."},
+  {"type":"points","title":"का महत्त्वाचं?","points":["कोणताही setup fail होऊ शकतो","Fixed risk = account safe","Discipline > Prediction"],"voice":"कोई भी सेटअप फेल हो सकता है. फिक्स रिस्क से अकाउंट बचा रहता है."},
+  {"type":"cta","line1":"algoattrading.com","line2":"AI Agent signals • SL सोबत","line3":"Follow @tradar_akshay","button":"आजच बघा","voice":"विज़िट करो अल्गो ए टी ट्रेडिंग डॉट कॉम, और फॉलो करो ट्रेडर अक्षय."}
+ ]
+}
