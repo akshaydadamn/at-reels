@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-11-pm",
+ "kind": "kaamkit",
+ "brand": "KAAMKIT",
+ "tag": "kaamkit.in  •  Digital Kits",
+ "footer": "kaamkit.in • UPI payment • Email वर download",
+ "theme": {"bg": [14, 30, 52], "accent": [255, 183, 3], "panel": [28, 50, 80]},
+ "topic": "Fresher's first interview: 'Tell me about yourself' var atakla - 3 part answer formula",
+ "scenes": [
+  {"type":"hook","lines":["पहिला interview,","आणि मन blank झालं?"],"sub":"'Tell me about yourself' pe atak gaye?","voice":"पहला इंटरव्यू, और टेल मी अबाउट योरसेल्फ पर दिमाग खाली? मेरे साथ भी हुआ था."},
+  {"type":"points","title":"3 भागात उत्तर द्या","points":["1. शिक्षण + मुख्य skill","2. एक project / काम","3. ही job का हवी आहे"],"voice":"जवाब तीन हिस्सों में दो. पढ़ाई और स्किल, फिर एक प्रोजेक्ट, फिर ये जॉब क्यों."},
+  {"type":"points","title":"Interview आधी","points":["उत्तर 60 सेकंदात ठेवा","आरशासमोर 3 वेळा बोला","Resume मधलंच सांगा"],"voice":"जवाब एक मिनट में रखो, और आईने के सामने तीन बार बोलकर देखो."},
+  {"type":"product","title":"Job Ready Kit","image":"assets/kaamkit/job-ready-kit.png","price":"₹99","mrp":"₹299","bullets":["100 interview Q&A + Hindi tips","10 Word resume templates + Marathi guide"],"url":"kaamkit.in","voice":"ऐसे सौ इंटरव्यू सवाल जवाब, और दस रिज़्यूमे टेम्पलेट, सिर्फ़ निन्यानवे रुपये में."},
+  {"type":"cta","line1":"kaamkit.in","line2":"UPI payment • Email वर download","line3":"Follow @kaamkit_in","button":"आजच घ्या","voice":"काम किट डॉट इन पर जाओ, और फॉलो करो काम किट."}
+ ]
+}
