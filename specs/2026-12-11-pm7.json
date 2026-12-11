@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-11-pm7",
+ "kind": "trading",
+ "topic": "NY session open in IST (~7 PM) - skip the first 15 min whipsaw, wait for the sweep + breakout retest (breakout_down)",
+ "tag": "XAUUSD  •  NY SESSION",
+ "scenes": [
+  {"type":"hook","lines":["7 वाजता NY open","आणि Gold वेडा?"],"sub":"Pehle 15 minute = sabse zyada fake moves","voice":"शाम सात बजे न्यू यॉर्क ओपन होते ही गोल्ड पागल क्यों हो जाता है?"},
+  {"type":"points","title":"NY Open मध्ये काय होते","points":["दोन्ही बाजूला wicks","London high/low sweep","News + spread वाढतो","FOMO entries = SL hit"],"voice":"ओपन पर दोनों तरफ विक बनती है, और लंदन का हाई लो स्वीप होता है."},
+  {"type":"chart","pattern":"breakout_down","title":"Break + Retest थांबा","sub":"Pehle break, phir retest, tab entry","note":"Retest = confirmation","labels":{"range":"Asia/London Range","retest":"Retest"},"voice":"मैं पहले ब्रेकआउट देखता हूँ, फिर रीटेस्ट का इंतज़ार करता हूँ."},
+  {"type":"points","title":"माझे NY Rules","points":["पहिले 15 min no trade","Red news आधी entry नाही","Retest नंतरच entry","SL + same lot size"],"voice":"मेरा नियम है, पहले पंद्रह मिनट कोई ट्रेड नहीं. रीटेस्ट के बाद ही एंट्री."},
+  {"type":"cta","line1":"Follow @tradar_akshay","line2":"रोज Gold + Session lessons","line3":"AI Agent signals: algoattrading.com","button":"FOLLOW करा","voice":"ऐसे और ट्रेडिंग लेसन के लिए फॉलो करो ट्रेडर अक्षय."}
+ ]
+}
