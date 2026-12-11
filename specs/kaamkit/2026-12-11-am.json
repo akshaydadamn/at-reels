@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-11-am",
+ "kind": "kaamkit",
+ "brand": "KAAMKIT",
+ "tag": "kaamkit.in  •  Digital Kits",
+ "footer": "kaamkit.in • UPI payment • Email वर download",
+ "theme": {"bg": [14, 30, 52], "accent": [255, 183, 3], "panel": [28, 50, 80]},
+ "topic": "Udhari vasool nahi hoti: 3 simple udhari register habits for shop owners",
+ "scenes": [
+  {"type":"hook","lines":["उधारी दिली,","पण वसूल होत नाही?"],"sub":"Udhari di, par paisa wapas nahi aata?","voice":"दुकान में उधारी दी, पर पैसा वापस नहीं आता? ये सुनो."},
+  {"type":"points","title":"उधारीचे 3 नियम","points":["रोज नाव + रक्कम + तारीख लिहा","ग्राहकाची एकूण बाकी एका ओळीत","30 दिवसांवरची बाकी आधी मागा"],"voice":"मैं हर उधारी नाम, रकम और तारीख के साथ लिखता हूँ."},
+  {"type":"points","title":"वसुली सोपी करा","points":["WhatsApp वर नम्र reminder","आठवड्यातून एकदा बाकी तपासा","नवीन उधारीसाठी limit ठेवा"],"voice":"हर हफ़्ते बाकी चेक करो, और विनम्र रिमाइंडर भेजो."},
+  {"type":"product","title":"दुकान हिशोब Excel Kit","image":"assets/kaamkit/excel-kit.png","price":"₹199","mrp":"₹499","bullets":["उधारी register + daily हिशोब","GST bill, stock, monthly report"],"url":"kaamkit.in","voice":"ये सब एक ही एक्सेल फ़ाइल में, सिर्फ़ एक सौ निन्यानवे रुपये में."},
+  {"type":"cta","line1":"kaamkit.in","line2":"UPI payment • Email वर download","line3":"Follow @kaamkit_in","button":"आजच घ्या","voice":"काम किट डॉट इन पर जाओ, और फॉलो करो काम किट."}
+ ]
+}
