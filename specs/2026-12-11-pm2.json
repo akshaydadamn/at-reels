@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-11-pm2",
+ "kind": "trading",
+ "topic": "Bearish Fair Value Gap (fvg_down) - wait for price to return into the gap, SL above the gap",
+ "tag": "XAUUSD  •  SMC",
+ "scenes": [
+  {"type":"hook","lines":["मोठी red candle?","लगेच SELL करू नका!"],"sub":"Gap bharne tak ruko, phir socho","voice":"मैं भी पहले बड़ी लाल कैंडल देखकर तुरंत सेल कर देता था."},
+  {"type":"chart","pattern":"fvg_down","title":"Bearish FVG","sub":"Gold M15 • example","note":"Price gap मध्ये परत येऊ द्या","labels":{"fvg":"FVG","tap":"Retest"},"voice":"तेज़ गिरावट में जो खाली जगह बचती है, उसे मैं फेयर वैल्यू गैप कहता हूँ."},
+  {"type":"chart","pattern":"fvg_down","seed":11,"title":"Gap Retest","sub":"Gold M15 • example","note":"Retest + rejection = setup","labels":{"fvg":"FVG","tap":"Rejection"},"voice":"मैं कीमत को उस गैप में वापस आने देता हूँ, फिर रिजेक्शन देखता हूँ."},
+  {"type":"points","title":"FVG Rules","points":["3 candles: मधल्या candle चा gap","Chase नको, retest ची वाट","Rejection दिसल्यावरच विचार","SL gap च्या वर"],"voice":"पीछा मत करो. स्टॉप लॉस हमेशा गैप के ऊपर रखता हूँ."},
+  {"type":"cta","line1":"Follow @tradar_akshay","line2":"रोज Gold SMC lessons","line3":"AI Agent signals: algoattrading.com","button":"FOLLOW करा","voice":"ऐसे और गोल्ड लेसन के लिए फॉलो करो ट्रेडर अक्षय."}
+ ]
+}
