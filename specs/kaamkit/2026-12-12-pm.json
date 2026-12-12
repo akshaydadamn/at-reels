@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-12-pm",
+ "kind": "kaamkit",
+ "brand": "KAAMKIT",
+ "tag": "kaamkit.in  •  Digital Kits",
+ "footer": "kaamkit.in • UPI payment • Email वर download",
+ "theme": {"bg": [14, 30, 52], "accent": [255, 183, 3], "panel": [28, 50, 80]},
+ "topic": "Customer aala, maal sampla: stock reorder level - 3 steps so shop never says 'nahi hai'",
+ "scenes": [
+  {"type":"hook","lines":["ग्राहक आला,","आणि माल संपलेला!"],"sub":"Customer wapas gaya, dusri dukan pe","voice":"ग्राहक आया, और माल खत्म! वो सीधा दूसरी दुकान पर चला गया."},
+  {"type":"points","title":"Reorder level ठरवा","points":["1. रोज किती विकतो ते पहा","2. माल यायला किती दिवस?","3. Reorder = रोजची विक्री × दिवस"],"voice":"रोज की बिक्री को, माल आने के दिनों से गुणा करो. यही रीऑर्डर लेवल."},
+  {"type":"points","title":"उदाहरण: तेल","points":["रोज 5 पिशव्या विकतात","Supplier 3 दिवसांत देतो","15 उरल्या की order करा"],"voice":"रोज पाँच पैकेट, सप्लायर तीन दिन में. पंद्रह बचें, तो ऑर्डर करो."},
+  {"type":"product","title":"दुकान हिशोब Excel Kit","image":"assets/kaamkit/excel-kit.png","price":"₹199","mrp":"₹499","bullets":["Stock register + reorder alert","GST bill, उधारी, daily हिशोब"],"url":"kaamkit.in","voice":"मेरी एक्सेल किट में स्टॉक कम होते ही अलर्ट दिखता है. सिर्फ़ एक सौ निन्यानवे रुपये."},
+  {"type":"cta","line1":"kaamkit.in","line2":"UPI payment • Email वर download","line3":"Follow @kaamkit_in","button":"आजच घ्या","voice":"काम किट डॉट इन पर जाओ, और फॉलो करो काम किट."}
+ ]
+}
