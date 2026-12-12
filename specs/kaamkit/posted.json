@@ -22,5 +22,14 @@
   "media_id": "17966416431000320",
   "voice": "stock",
   "posted_ist": "2026-12-12 08:49"
+ },
+ {
+  "id": "2026-12-12-pm",
+  "product": "Excel Kit",
+  "topic": "Customer aala, maal sampla: stock reorder level - 3 steps so shop never says 'nahi hai'",
+  "media_id": "18505227553108285",
+  "voice": "stock",
+  "voice_error": "at-voice repo not attached to this scheduled task (add_repo unavailable; GitHub 403: repository access not enabled for this session)",
+  "posted_ist": "2026-12-12 19:45"
  }
 ]
