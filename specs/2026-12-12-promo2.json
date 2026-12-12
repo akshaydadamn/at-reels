@@ -1,0 +1,72 @@
+{
+ "id": "2026-12-12-promo2",
+ "kind": "promo",
+ "style": "glass",
+ "topic": "How an AI Agent signal is built step by step - structure, zone, confirmation, then SL/TP",
+ "tag": "AI AGENT  •  SIGNAL STEPS",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "एक signal कसा",
+    "तयार होतो?"
+   ],
+   "sub": "Signal ke peeche 4 steps",
+   "voice": "ए आई एजेंट का सिग्नल कैसे बनता है? मैं चार स्टेप में बताता हूँ."
+  },
+  {
+   "type": "chart",
+   "pattern": "ob_up",
+   "title": "Structure > Zone",
+   "sub": "Trend आणि zone आधी",
+   "note": "Structure first",
+   "labels": {
+    "ob": "Zone",
+    "tap": "Confirm"
+   },
+   "voice": "पहले मार्केट स्ट्रक्चर, फिर वो ज़ोन जहाँ प्राइस रिएक्ट कर सकता है."
+  },
+  {
+   "type": "points",
+   "title": "Step 3-4",
+   "points": [
+    "Zone वर confirmation",
+    "नाही तर signal नाही",
+    "SL structure पलीकडे",
+    "TP risk-reward ने"
+   ],
+   "voice": "ज़ोन पर कन्फर्मेशन मिले तभी सिग्नल. फिर स्टॉप लॉस और टारगेट तय होते हैं."
+  },
+  {
+   "type": "signal",
+   "title": "Sample format",
+   "card": {
+    "symbol": "XAUUSD",
+    "side": "BUY",
+    "rows": [
+     [
+      "Entry",
+      "Zone वर"
+     ],
+     [
+      "SL",
+      "Structure खाली"
+     ],
+     [
+      "TP",
+      "1:2 RR"
+     ]
+    ]
+   },
+   "voice": "ये सिर्फ सैंपल फॉर्मेट है. रिस्क और फैसला हमेशा आपका."
+  },
+  {
+   "type": "cta",
+   "line1": "algoattrading.com",
+   "line2": "Structure > Zone > Confirm > SL/TP",
+   "line3": "Follow @tradar_akshay",
+   "button": "FOLLOW करा",
+   "voice": "विज़िट करो अल्गो ए टी ट्रेडिंग डॉट कॉम, और फॉलो करो ट्रेडर अक्षय."
+  }
+ ]
+}
