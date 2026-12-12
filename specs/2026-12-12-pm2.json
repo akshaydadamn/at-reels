@@ -1,0 +1,14 @@
+{
+ "id": "2026-12-12-pm2",
+ "kind": "trading",
+ "style": "glass",
+ "topic": "Bearish Order Block (ob_down) - last up candle before the drop, wait for price to return, SL above the block",
+ "tag": "XAUUSD  •  SMC",
+ "scenes": [
+  {"type":"hook","lines":["Gold मध्ये SELL कुठून?","Random entry नको!"],"sub":"Order Block samjho pehle","voice":"मैं पहले कहीं से भी सेल कर देता था, फिर ऑर्डर ब्लॉक समझा."},
+  {"type":"chart","pattern":"ob_down","title":"Bearish Order Block","sub":"Gold M15 • example","note":"Drop आधीची शेवटची green candle","labels":{"ob":"Order Block","bos":"BOS"},"voice":"तेज़ गिरावट से पहले की आखिरी हरी कैंडल को मैं ऑर्डर ब्लॉक मानता हूँ."},
+  {"type":"chart","pattern":"ob_down","seed":7,"title":"OB Retest","sub":"Gold M15 • example","note":"Price OB मध्ये परत येऊ द्या","labels":{"ob":"OB Zone","tap":"Tap + Rejection"},"voice":"फिर मैं कीमत को उसी ज़ोन में वापस आने देता हूँ."},
+  {"type":"points","title":"OB Rules","points":["आधी BOS confirm करा","OB premium zone मध्ये हवा","Tap नंतर rejection बघा","SL OB च्या वर"],"voice":"ब्रेक ऑफ स्ट्रक्चर के बाद ही, और स्टॉप लॉस ब्लॉक के ऊपर."},
+  {"type":"cta","line1":"Follow @tradar_akshay","line2":"रोज Gold SMC lessons","line3":"AI Agent signals: algoattrading.com","button":"FOLLOW करा","voice":"ऐसे और गोल्ड लेसन के लिए फॉलो करो ट्रेडर अक्षय."}
+ ]
+}
