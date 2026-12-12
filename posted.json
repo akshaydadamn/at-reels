@@ -69,5 +69,16 @@
   "voice": "owner",
   "style": "glass",
   "posted_ist": "2026-12-12 12:45"
+ },
+ {
+  "id": "2026-12-12-pm2",
+  "kind": "trading",
+  "topic": "Bearish Order Block (ob_down) - last up candle before the drop, wait for price to return, SL above the block",
+  "media_id": "18084317033401317",
+  "youtube_id": null,
+  "voice": "stock",
+  "voice_error": "at-voice repo not attached to this scheduled run: gh api repos/akshaydadamn/at-voice -> HTTP 403 'GitHub access to this repository is not enabled for this session. This is a run of a scheduled task, and a run cannot add repositories'; git clone: 'could not read Username for https://github.com'; setup_voice.sh: 'cd: can't cd to ../at-voice' (REEL_VOICE_REF=/ref.wav)",
+  "style": "glass",
+  "posted_ist": "2026-12-12 14:00"
  }
 ]
