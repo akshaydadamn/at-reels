@@ -26,6 +26,11 @@ Language: on-screen text is a Marathi + Hindi mix, and the voiceover is Hindi (A
 4b. Upload the same URL to YouTube as a Short with Windsor `upload_video` (connector `youtube`, account `177575`, public, `made_for_kids: false`, category `27`, title ending in `#Shorts`)
 5. Add the entry to `posted.json` (with `media_id` and `youtube_id`). Delete reels older than 7 days from `reels/`.
 
+## Look and voice (Akshay's choice, 2026-12-12)
+- **Style:** every AT Trading reel spec sets `"style": "glass"` (soft moving colour blobs, coral accent). Other styles in the engine: `gold`, `neon`, `market`.
+- **Voice:** Akshay's own cloned voice (see step 0). The stock voice is only a fallback. When the clone fails, write the exact
+  error (last lines of the `CLONE FAILED` output, or the add_repo/clone/setup error) into the posted.json entry as `voice_error`.
+
 ## Spec format
 ```json
 {"id":"2026-12-10-pm2","kind":"trading","topic":"short unique topic","tag":"XAUUSD  •  SMC",
