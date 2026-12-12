@@ -1,0 +1,13 @@
+{
+ "id": "2026-12-12-promo",
+ "kind": "promo",
+ "topic": "24h market watch - AI Agent watches Gold/BTC/Oil charts while you work or sleep, alerts only when a setup forms",
+ "tag": "AI AGENT  •  24H WATCH",
+ "scenes": [
+  {"type":"hook","lines":["दिवसभर chart बघत","बसायची गरज नाही"],"sub":"Pura din chart dekhna zaroori nahi","voice":"क्या आप भी पूरा दिन चार्ट के सामने बैठे रहते हो?"},
+  {"type":"points","title":"माझी अडचण होती","points":["Job / काम चालू","Market रात्री move होतो","Setup miss होतो","Screen वर थकवा"],"voice":"मेरे साथ भी यही होता था. मार्केट रात में मूव करता, और सेटअप मिस हो जाता."},
+  {"type":"points","title":"AI Agent काय करतो","points":["Gold, BTC, Oil वर नजर","SMC structure check","Setup बनला तरच alert","बाकी वेळ तुम्ही free"],"voice":"इसलिए मैंने ए आई एजेंट बनाया. ये चौबीस घंटे मार्केट वॉच करता है."},
+  {"type":"signal","title":"Alert असा येतो","card":{"symbol":"XAUUSD","side":"BUY","rows":[["Entry","Zone वर"],["SL","Structure खाली"],["TP","1:2 RR"]]},"voice":"सेटअप बनने पर ही अलर्ट आता है, स्टॉप लॉस के साथ. फैसला आपका."},
+  {"type":"cta","line1":"algoattrading.com","line2":"24h market watch • AI Agent","line3":"Follow @tradar_akshay","button":"आजच बघा","voice":"विज़िट करो अल्गो ए टी ट्रेडिंग डॉट कॉम, और फॉलो करो ट्रेडर अक्षय."}
+ ]
+}
