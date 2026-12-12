@@ -311,10 +311,104 @@ def scene_frame(img, d, sc, tl, dur, ctx):
         d.text(((W - tw) / 2, by + 28), t, font=f, fill=A(BG, ba))
     return img
 
+
+# ------------------------------------------------------------------ visual styles
+# "gold" (default, floating gold dust), "neon" (synthwave grid), "market" (scrolling candle wall + ticker tape),
+# "glass" (soft moving colour blobs). Each style also sets default colours unless the spec has its own "theme".
+STYLE_COLORS = {
+    "gold":   {"bg": (10, 14, 24), "accent": (245, 190, 60), "panel": (25, 32, 50)},
+    "neon":   {"bg": (12, 6, 30), "accent": (0, 230, 255), "panel": (30, 16, 60)},
+    "market": {"bg": (6, 16, 12), "accent": (60, 230, 140), "panel": (16, 36, 28)},
+    "glass":  {"bg": (14, 18, 40), "accent": (255, 120, 90), "panel": (34, 40, 80)},
+}
+_bgc = {}
+def _grad(top, bot):
+    import numpy as np
+    k = ("g", top, bot)
+    if k not in _bgc:
+        a = np.linspace(0, 1, H)[:, None, None]
+        arr = (np.array(top)[None, None, :] * (1 - a) + np.array(bot)[None, None, :] * a).astype("uint8")
+        arr = np.repeat(arr, W, axis=1)
+        _bgc[k] = Image.fromarray(np.dstack([arr, np.full((H, W, 1), 255, "uint8")]), "RGBA")
+    return _bgc[k]
+
+def _blob(col, r):
+    from PIL import ImageFilter
+    k = ("b", col, r)
+    if k not in _bgc:
+        s = Image.new("RGBA", (r // 2, r // 2), (0, 0, 0, 0)); dd = ImageDraw.Draw(s)
+        dd.ellipse((r // 8, r // 8, r * 3 // 8, r * 3 // 8), fill=col + (150,))
+        _bgc[k] = s.filter(ImageFilter.GaussianBlur(r // 14)).resize((r, r), Image.BILINEAR)
+    return _bgc[k]
+
+def _candle_wall():
+    k = ("wall",)
+    if k not in _bgc:
+        rnd = random.Random(3); w = W * 2
+        im = Image.new("RGBA", (w, 900), (0, 0, 0, 0)); dd = ImageDraw.Draw(im); p = 450.0
+        for i in range(w // 36):
+            o = p; c = p + rnd.uniform(-40, 40) + (450 - p) * 0.08
+            hi = min(o, c) - rnd.uniform(5, 40); lo = max(o, c) + rnd.uniform(5, 40)
+            col = (60, 230, 140, 55) if c < o else (235, 70, 80, 45)
+            x = i * 36 + 18; dd.line((x, hi, x, lo), fill=col, width=3)
+            dd.rectangle((x - 11, min(o, c), x + 11, max(o, c) + 2), fill=col); p = c
+        _bgc[k] = im
+    return _bgc[k]
+
+def draw_bg(t, style):
+    if style == "neon":
+        img = _grad((12, 6, 30), (60, 10, 80)).copy()
+        lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(lay)
+        hz = 1480
+        for r, a in ((230, 35), (170, 45), (120, 60)):
+            d.ellipse((W / 2 - r, hz - r - 40, W / 2 + r, hz + r - 40), fill=(255, 60, 160, a))
+        for i in range(1, 14):   # perspective floor lines scrolling toward viewer
+            z = (i - (t * 1.4) % 1) / 13; y = hz + (H - hz) * z * z
+            d.line((0, y, W, y), fill=(0, 230, 255, int(25 + 110 * z)), width=2)
+        for i in range(-10, 11):
+            d.line((W / 2 + i * 40, hz, W / 2 + i * 260, H), fill=(0, 230, 255, 60), width=2)
+        d.line((0, hz, W, hz), fill=(0, 230, 255, 140), width=3)
+        for k in range(30):
+            px = (k * 337) % W; py = (k * 211) % (hz - 200); a = int(60 + 60 * math.sin(t * 3 + k))
+            d.ellipse((px - 2, py - 2, px + 2, py + 2), fill=(255, 255, 255, a))
+        img.alpha_composite(lay)
+        return img
+    if style == "market":
+        img = _grad((6, 16, 12), (4, 30, 22)).copy(); wall = _candle_wall()
+        off = int(t * 60) % W
+        img.alpha_composite(wall.crop((off, 0, off + W, 900)), (0, 560))
+        d = ImageDraw.Draw(img, "RGBA")
+        d.rectangle((0, 1760, W, 1820), fill=(0, 0, 0, 160))
+        tape = "   XAUUSD  •  BTCUSD  •  ETHUSD  •  USOIL  •  XAGUSD  •  SMC  •  ICT  •  RISK FIRST   "
+        f = F(30, "Medium"); tw = d.textlength(tape, font=f); x0 = -(t * 140) % tw
+        for rep in range(3):
+            d.text((x0 - tw + rep * tw, 1772), tape, font=f, fill=(60, 230, 140, 200))
+        return img
+    if style == "glass":
+        img = _grad((14, 18, 40), (40, 20, 60)).copy()
+        for k, (col, r, sx, sy, ph) in enumerate([((255, 120, 90), 900, 300, 500, 0), ((80, 140, 255), 1000, 800, 1200, 2),
+                                                   ((180, 90, 255), 800, 200, 1500, 4)]):
+            b = _blob(col, r)
+            x = int(sx + 180 * math.sin(t * 0.5 + ph) - r / 2); y = int(sy + 150 * math.cos(t * 0.4 + ph) - r / 2)
+            img.paste(b, (x, y), b)
+        return img
+    img = Image.new("RGBA", (W, H), A(BG, 1)); d = ImageDraw.Draw(img, "RGBA")
+    for k in range(40):
+        px = (k * 263 + 37) % W; py = (k * 491 + 1920 - t * (20 + k % 5 * 12)) % H; rr = 2 + k % 3
+        d.ellipse((px - rr, py - rr, px + rr, py + rr), fill=GOLD + (25 + k % 4 * 10,))
+    return img
+
+def draw_wipe(d, tl, style):
+    """accent band sweeping across at each scene start"""
+    if style == "gold" or tl > 0.4: return
+    k = tl / 0.4; x = -400 + k * (W + 800)
+    d.polygon([(x - 300, 0), (x, 0), (x - 700, H), (x - 1000, H)], fill=A(GOLD, 0.35 * (1 - k)))
+
 def apply_theme(spec):
     """Optional per-spec branding: {"theme": {"bg": [r,g,b], "accent": [r,g,b], "panel": [r,g,b]}}. Defaults = AT Trading."""
     global BG, GOLD, PANEL
-    th = spec.get("theme") or {}
+    th = dict(STYLE_COLORS.get(spec.get("style", "gold"), {}))
+    th.update(spec.get("theme") or {})
     if th.get("bg"): BG = tuple(th["bg"])
     if th.get("accent"): GOLD = tuple(th["accent"])
     if th.get("panel"): PANEL = tuple(th["panel"])
@@ -367,10 +461,9 @@ def build(spec, out):
     ctx = {}; tag = spec.get("tag", "XAUUSD  •  SMC")
     for fi in range(int(total * FPS)):
         t = fi / FPS
-        img = Image.new("RGBA", (W, H), A(BG, 1)); d = ImageDraw.Draw(img, "RGBA")
-        for k in range(40):
-            px = (k * 263 + 37) % W; py = (k * 491 + 1920 - t * (20 + k % 5 * 12)) % H; rr = 2 + k % 3
-            d.ellipse((px - rr, py - rr, px + rr, py + rr), fill=GOLD + (25 + k % 4 * 10,))
+        img = draw_bg(t, spec.get("style", "gold")); d = ImageDraw.Draw(img, "RGBA")
+        sc_now = next(s for s in reversed(scenes) if s["_t0"] <= t)
+        draw_wipe(d, t - sc_now["_t0"], spec.get("style", "gold"))
         d.rectangle((0, 0, W * t / total, 10), fill=A(GOLD, 1))
         d.text((60, 70), spec.get("brand", "AT TRADING"), font=F(34), fill=A(GOLD, 1))
         d.text((60, 112), tag, font=F(28, "Medium"), fill=A(GREY, 1))
@@ -397,8 +490,9 @@ def stills(spec, prefix):
     """render one frame from the middle of each scene for a visual check"""
     apply_theme(spec); ctx = {}; t0 = 0
     for k, sc in enumerate(spec["scenes"]):
-        img = Image.new("RGBA", (W, H), A(BG, 1)); d = ImageDraw.Draw(img, "RGBA")
-        scene_frame(img, d, sc, 5.5, 6.0, ctx); img.convert("RGB").resize((360, 640)).save(f"{prefix}_{k}.png")
+        img = draw_bg(5.5, spec.get("style", "gold")); d = ImageDraw.Draw(img, "RGBA")
+        d.text((60, 70), spec.get("brand", "AT TRADING"), font=F(34), fill=A(GOLD, 1))
+        img = scene_frame(img, d, sc, 5.5, 6.0, ctx); img.convert("RGB").resize((360, 640)).save(f"{prefix}_{k}.png")
 
 if __name__ == "__main__":
     spec = json.load(open(sys.argv[1]))
