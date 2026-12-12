@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-12-am",
+ "kind": "kaamkit",
+ "brand": "KAAMKIT",
+ "tag": "kaamkit.in  •  Digital Kits",
+ "footer": "kaamkit.in • UPI payment • Email वर download",
+ "theme": {"bg": [14, 30, 52], "accent": [255, 183, 3], "panel": [28, 50, 80]},
+ "topic": "WhatsApp offer message AI ne: ChatGPT la 4 gosti sanga (dukan, offer, deadline, Marathi tone)",
+ "scenes": [
+  {"type":"hook","lines":["ChatGPT ने लिहिलेला","offer message बोअर वाटतो?"],"sub":"Customer padhta hi nahi?","voice":"चैटजीपीटी का लिखा ऑफर मैसेज बोरिंग लगता है? गलती प्रॉम्प्ट में है."},
+  {"type":"points","title":"Prompt मध्ये 4 गोष्टी","points":["1. दुकान कोणतं, कुठे","2. नेमकी offer + किंमत","3. शेवटची तारीख","4. भाषा: सोपी मराठी"],"voice":"प्रॉम्प्ट में चार चीज़ें बताओ. दुकान, ऑफर, आखिरी तारीख, और भाषा."},
+  {"type":"points","title":"Message छोटा ठेवा","points":["4-5 ओळी पुरे","1-2 emoji, जास्त नाही","शेवटी: 'Reply करा' किंवा पत्ता"],"voice":"मैसेज चार पांच लाइन का रखो, और आखिर में साफ़ लिखो, रिप्लाई करो."},
+  {"type":"product","title":"Business AI Prompt Pack","image":"assets/kaamkit/prompt-pack.png","price":"₹149","mrp":"₹399","bullets":["300 ready prompts: WhatsApp, offers, reels","12 सण + 18 business types"],"url":"kaamkit.in","voice":"ऐसे तीन सौ रेडी प्रॉम्प्ट, बारह त्योहार और अठारह बिज़नेस के लिए, सिर्फ़ एक सौ उनचास रुपये."},
+  {"type":"cta","line1":"kaamkit.in","line2":"UPI payment • Email वर download","line3":"Follow @kaamkit_in","button":"आजच घ्या","voice":"काम किट डॉट इन पर जाओ, और फॉलो करो काम किट."}
+ ]
+}
