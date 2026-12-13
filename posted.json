@@ -99,5 +99,16 @@
   "voice": "owner",
   "style": "glass",
   "posted_ist": "2026-12-13 07:03"
+ },
+ {
+  "id": "2026-12-13-agent-split",
+  "kind": "promo",
+  "topic": "Akshay facecam split-screen: website login -> 12 AI agents connect -> vote BUY/SELL/WAIT on XAUUSD/BTCUSD/ETHUSD/USOIL -> consensus -> MT5 EA; NO TRADE when agents disagree",
+  "media_id": "18035726345878979",
+  "youtube_id": null,
+  "voice": "owner real",
+  "style": "split-screen edit",
+  "posted_ist": "2026-12-13 18:30",
+  "note": "extra manual post requested by Akshay; not the daily 7 AM slot"
  }
 ]
