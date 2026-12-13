@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-13-am7",
+ "kind": "promo",
+ "style": "glass",
+ "topic": "Emotions vs rules - FOMO entry on a big candle and revenge trade after SL vs AI Agent waiting for sweep + confirmation with fixed risk",
+ "tag": "AI AGENT  •  RULES vs EMOTIONS",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": ["मोठी candle दिसली", "की लगेच entry?"],
+   "sub": "FOMO vs AI Agent के rules",
+   "voice": "बड़ी कैंडल देखते ही आप भी तुरंत एंट्री ले लेते हो?"
+  },
+  {
+   "type": "chart",
+   "pattern": "sweep_down",
+   "seed": 11,
+   "title": "FOMO चा trap",
+   "sub": "High तुटला म्हणून buy?",
+   "note": "AI Agent: confirmation ची wait",
+   "labels": {"level": "Equal Highs", "sweep": "FOMO buy", "choch": "CHoCH"},
+   "voice": "हाई टूटते ही लोग बाय करते हैं, फिर प्राइस पलट जाता है."
+  },
+  {
+   "type": "points",
+   "title": "Manual vs AI Agent",
+   "points": [
+    "Manual: FOMO मध्ये late entry",
+    "AI Agent: setup match तरच",
+    "Manual: SL नंतर revenge trade",
+    "AI Agent: rules same, risk fixed"
+   ],
+   "voice": "मैं मैनुअल ट्रेड में डर और लालच से फैसले बदलता था. एजेंट हर बार वही रूल्स फॉलो करता है."
+  },
+  {
+   "type": "hook",
+   "lines": ["Loss पण होतो,", "पण risk ठरलेला"],
+   "sub": "हर trade ला SL entry आधी",
+   "voice": "लॉस होते हैं, ये सच है. पर हर ट्रेड में स्टॉप लॉस पहले से तय होता है."
+  },
+  {
+   "type": "cta",
+   "line1": "algoattrading.com",
+   "line2": "Emotion नाही, rules",
+   "line3": "Follow @tradar_akshay",
+   "button": "FOLLOW करा",
+   "voice": "अल्गो ए टी ट्रेडिंग डॉट कॉम पर देखो, और फॉलो करो ट्रेडर अक्षय."
+  }
+ ]
+}
