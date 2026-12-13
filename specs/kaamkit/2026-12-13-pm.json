@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-13-pm",
+ "kind": "kaamkit",
+ "brand": "KAAMKIT",
+ "tag": "kaamkit.in  •  Digital Kits",
+ "footer": "kaamkit.in • UPI payment • Email वर download",
+ "theme": {"bg": [14, 30, 52], "accent": [255, 183, 3], "panel": [28, 50, 80]},
+ "topic": "Gharguti tiffin/home seller: Christmas-New Year la kay post karu? 3 post ideas + AI prompt (Prompt Pack, festival angle)",
+ "scenes": [
+  {"type":"hook","lines":["New Year जवळ आलं,","पण post काय करू?"],"sub":"Ghar se business, ideas zero?","voice":"न्यू ईयर आने वाला है, और आपको पता नहीं क्या पोस्ट करें? सुनो."},
+  {"type":"points","title":"3 post ideas","points":["1. आमच्या kitchen मधून 2026","2. New Year special menu","3. Customers ना थँक यू"],"voice":"तीन आइडिया. साल भर की झलक, न्यू ईयर स्पेशल मेन्यू, और ग्राहकों को थैंक यू."},
+  {"type":"points","title":"AI ला असं विचारा","points":["'मी घरगुती tiffin चालवते'","'New Year offer post लिही'","'सोपी मराठी, 5 ओळी'"],"voice":"एआई को अपना बिज़नेस, मौका और भाषा बताओ. पोस्ट तीस सेकंड में तैयार."},
+  {"type":"product","title":"Business AI Prompt Pack","image":"assets/kaamkit/prompt-pack.png","price":"₹149","mrp":"₹399","bullets":["300 ready prompts: posts, offers, reels","12 सण + 18 business types"],"url":"kaamkit.in","voice":"ऐसे तीन सौ रेडी प्रॉम्प्ट, बारह त्योहारों के लिए, सिर्फ़ एक सौ उनचास रुपये."},
+  {"type":"cta","line1":"kaamkit.in","line2":"UPI payment • Email वर download","line3":"Follow @kaamkit_in","button":"आजच घ्या","voice":"काम किट डॉट इन पर जाओ, और फॉलो करो काम किट."}
+ ]
+}
