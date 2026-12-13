@@ -1,0 +1,17 @@
+{
+ "id": "2026-12-13-am",
+ "kind": "kaamkit",
+ "brand": "KAAMKIT",
+ "tag": "kaamkit.in  •  Digital Kits",
+ "footer": "kaamkit.in • UPI payment • Email वर download",
+ "theme": {"bg": [14, 30, 52], "accent": [255, 183, 3], "panel": [28, 50, 80]},
+ "topic": "Ek ghar, teen kaam: mulga job shodhtoy, baba dukan chalavtat, tai business post karte - 3 quick fixes (Starter Bundle)",
+ "scenes": [
+  {"type":"hook","lines":["मुलगा job शोधतोय,","बाबा दुकान चालवतात?"],"sub":"Ghar ke teen kaam, ek hi jagah solution","voice":"घर में बेटा जॉब ढूंढ रहा है, और पापा दुकान चलाते हैं? ये सुनो!"},
+  {"type":"points","title":"Job साठी","points":["Resume फक्त 1 page","वर Skills, मग Education","प्रत्येक job साठी थोडा बदल"],"voice":"रिज़्यूमे एक पेज का रखो. ऊपर स्किल्स, और हर जॉब के लिए थोड़ा बदलो."},
+  {"type":"points","title":"दुकानासाठी","points":["रोजचा हिशोब रोज लिहा","उधारी वेगळ्या register मध्ये","महिन्याला खरा नफा पहा"],"voice":"दुकान का हिसाब रोज़ लिखो. उधारी अलग रखो, और महीने का असली मुनाफ़ा देखो."},
+  {"type":"points","title":"Business post साठी","points":["AI ला दुकान + offer सांगा","Marathi tone मागा","सणाआधी 3 दिवस post करा"],"voice":"एआई को दुकान और ऑफर बताओ, मराठी में पोस्ट मांगो. त्योहार से पहले डालो."},
+  {"type":"product","title":"KaamKit Starter Bundle","image":"assets/kaamkit/starter-bundle.png","price":"₹349","mrp":"₹447","bullets":["Job Ready + Excel + AI Prompt Kit","तिन्ही kits एकाच order मध्ये"],"url":"kaamkit.in","voice":"मेरे स्टार्टर बंडल में तीनों किट्स हैं. सिर्फ़ तीन सौ उनचास रुपये."},
+  {"type":"cta","line1":"kaamkit.in","line2":"UPI payment • Email वर download","line3":"Follow @kaamkit_in","button":"आजच घ्या","voice":"काम किट डॉट इन पर जाओ, और फॉलो करो काम किट."}
+ ]
+}
