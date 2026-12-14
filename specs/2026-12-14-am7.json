@@ -1,0 +1,73 @@
+{
+ "id": "2026-12-14-am7",
+ "kind": "promo",
+ "style": "glass",
+ "topic": "Multi-timeframe check - manual trader enters on one 5-min chart against the H4 trend vs AI Agent checking H4 structure, H1 zone and M15 confirmation together before giving SL/TP",
+ "tag": "AI AGENT  •  MULTI-TIMEFRAME",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "5 min chart बघून",
+    "entry घेतली?"
+   ],
+   "sub": "मोठा trend उलटा तर नाही ना?",
+   "voice": "सिर्फ पांच मिनट का चार्ट देखकर एंट्री लेते हो?"
+  },
+  {
+   "type": "points",
+   "title": "Manual vs AI Agent",
+   "points": [
+    "Manual: एका वेळी एकच chart",
+    "AI Agent: H4 + H1 + M15 एकत्र",
+    "Manual: H4 trend miss होतो",
+    "AI Agent: तिन्ही match तरच signal"
+   ],
+   "voice": "मैनुअल में मैं एक ही चार्ट देखता था, एजेंट तीन टाइमफ्रेम साथ देखता है."
+  },
+  {
+   "type": "chart",
+   "pattern": "bos_up",
+   "seed": 23,
+   "title": "H4 trend पहिला",
+   "sub": "मग H1 zone, मग M15 confirmation",
+   "note": "Trend सोबत, विरुद्ध नाही",
+   "labels": {
+    "bos": "H4 BOS"
+   },
+   "voice": "पहले बड़ा ट्रेंड, फिर ज़ोन, फिर छोटे चार्ट पर कन्फर्मेशन."
+  },
+  {
+   "type": "signal",
+   "title": "Signal आधीच ठरलेला",
+   "card": {
+    "symbol": "XAUUSD",
+    "side": "BUY",
+    "rows": [
+     [
+      "Check",
+      "H4 • H1 • M15"
+     ],
+     [
+      "SL",
+      "Entry आधी fix"
+     ],
+     [
+      "TP",
+      "Entry आधी fix"
+     ]
+    ],
+    "footer": "AI Agent • Gold / BTC / ETH / Oil"
+   },
+   "voice": "हर सिग्नल में स्टॉप लॉस, टारगेट पहले से. लॉस होते हैं, पर रिस्क तय रहता है."
+  },
+  {
+   "type": "cta",
+   "line1": "algoattrading.com",
+   "line2": "एक chart नाही, पूर्ण picture",
+   "line3": "Follow @tradar_akshay",
+   "button": "FOLLOW करा",
+   "voice": "अल्गो ए टी ट्रेडिंग डॉट कॉम पर देखो, और फॉलो करो ट्रेडर अक्षय."
+  }
+ ]
+}
