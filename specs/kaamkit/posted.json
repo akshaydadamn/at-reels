@@ -58,5 +58,14 @@
   "voice": "stock",
   "voice_error": "at-voice repo not attached to this scheduled task (add_repo unavailable; GitHub 403: repository access not enabled for this session)",
   "posted_ist": "2026-12-14 09:00"
+ },
+ {
+  "id": "2026-12-14-pm",
+  "product": "Excel Kit",
+  "topic": "Dukan roj bharleli, mahina sampla tari galla rikama - paise gele kuthe? Daily hisab 3 columns + gharkharch galla madhun lihine (Excel Kit, story)",
+  "media_id": "17918873433280748",
+  "voice": "stock",
+  "voice_error": "at-voice repo not attached to this scheduled task (add_repo unavailable; GitHub 403: repository access not enabled for this session)",
+  "posted_ist": "2026-12-14 19:50"
  }
 ]
