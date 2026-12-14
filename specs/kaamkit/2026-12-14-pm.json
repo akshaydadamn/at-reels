@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-14-pm",
+ "kind": "kaamkit",
+ "brand": "KAAMKIT",
+ "tag": "kaamkit.in  •  Digital Kits",
+ "footer": "kaamkit.in • UPI payment • Email वर download",
+ "theme": {"bg": [14, 30, 52], "accent": [255, 183, 3], "panel": [28, 50, 80]},
+ "topic": "Dukan roj bharleli, mahina sampla tari galla rikama - paise gele kuthe? Daily hisab 3 columns + gharkharch galla madhun lihine (Excel Kit, story)",
+ "scenes": [
+  {"type":"hook","lines":["दुकान रोज भरलेलं,","पण गल्ला रिकामा?"],"sub":"Mahina khatam, paisa gaya kahan?","voice":"दुकान रोज भरी रहती है, फिर भी महीने के आखिर में गल्ला खाली? पैसा गया कहाँ?"},
+  {"type":"points","title":"रोज रात 2 मिनिट","points":["1. आजची विक्री (Cash + UPI)","2. आजचा खर्च (माल, भाडं)","3. गल्ल्यात किती उरले?"],"voice":"रोज रात दो मिनट. आज की बिक्री, आज का खर्चा, और गल्ले में कितना बचा."},
+  {"type":"points","title":"सगळ्यात मोठी चूक","points":["घरखर्चासाठी गल्ल्यातून पैसे","पण कुठेच लिहिलं नाही","एक वेगळी ओळ: घरखर्च"],"voice":"सबसे बड़ी गलती, घर के लिए गल्ले से पैसे निकाले, और कहीं लिखा ही नहीं."},
+  {"type":"product","title":"दुकान हिशोब Excel Kit","image":"assets/kaamkit/excel-kit.png","price":"₹199","mrp":"₹499","bullets":["Daily हिशोब + monthly report","GST bill, stock, उधारी register"],"url":"kaamkit.in","voice":"मेरी एक्सेल किट में डेली हिसाब भरो, महीने की रिपोर्ट अपने आप बनती है. सिर्फ़ एक सौ निन्यानवे रुपये."},
+  {"type":"cta","line1":"kaamkit.in","line2":"UPI payment • Email वर download","line3":"Follow @kaamkit_in","button":"आजच घ्या","voice":"काम किट डॉट इन पर जाओ, और फॉलो करो काम किट."}
+ ]
+}
