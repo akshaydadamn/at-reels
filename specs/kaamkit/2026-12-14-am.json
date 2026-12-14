@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-14-am",
+ "kind": "kaamkit",
+ "brand": "KAAMKIT",
+ "tag": "kaamkit.in  •  Digital Kits",
+ "footer": "kaamkit.in • UPI payment • Email वर download",
+ "theme": {"bg": [14, 30, 52], "accent": [255, 183, 3], "panel": [28, 50, 80]},
+ "topic": "50 jagi apply kela, ek pan call nahi? Resume ATS madhe reject - 3 resume mistakes (photo/table design, job keywords, file naav)",
+ "scenes": [
+  {"type":"hook","lines":["50 ठिकाणी apply केलं,","एकही call नाही?"],"sub":"Resume शायद machine ही reject कर रही है","voice":"पचास जगह अप्लाई किया, और एक भी कॉल नहीं? शायद आपका रिज़्यूमे मशीन ही रिजेक्ट कर रही है."},
+  {"type":"points","title":"चूक 1: fancy design","points":["Photo, table, icons टाळा","Simple 1 column ठेवा","Word / PDF सरळ format"],"voice":"पहली गलती, फैंसी डिज़ाइन. फोटो, टेबल और आइकन हटाओ, सिंपल एक कॉलम रखो."},
+  {"type":"points","title":"चूक 2 आणि 3","points":["Job post मधले शब्द वापरा","उदा. Tally, Excel, Sales","File नाव: Naav_Role_Resume"],"voice":"जॉब पोस्ट के शब्द अपने रिज़्यूमे में डालो. और फाइल का नाम, अपना नाम और रोल रखो."},
+  {"type":"product","title":"Job Ready Kit","image":"assets/kaamkit/job-ready-kit.png","price":"₹99","mrp":"₹299","bullets":["10 simple Word resume templates","100 interview Q&A + Hindi tips"],"url":"kaamkit.in","voice":"मेरे जॉब रेडी किट में दस सिंपल वर्ड टेम्पलेट, और सौ इंटरव्यू सवाल जवाब हैं, सिर्फ़ निन्यानवे रुपये."},
+  {"type":"cta","line1":"kaamkit.in","line2":"UPI payment • Email वर download","line3":"Follow @kaamkit_in","button":"आजच घ्या","voice":"काम किट डॉट इन पर जाओ, और फॉलो करो काम किट."}
+ ]
+}
