@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-15-pm",
+ "kind": "kaamkit",
+ "brand": "KAAMKIT",
+ "tag": "kaamkit.in  •  Digital Kits",
+ "footer": "kaamkit.in • UPI payment • Email वर download",
+ "theme": {"bg": [14, 30, 52], "accent": [255, 183, 3], "panel": [28, 50, 80]},
+ "topic": "Customer ne WhatsApp var price vicharli, mag seen karun gayab? Reply madhe 3 gosti + AI follow-up message (Prompt Pack, story)",
+ "scenes": [
+  {"type":"hook","lines":["Price विचारली,","मग Seen करून गायब?"],"sub":"Customer wapas kyun nahi aaya?","voice":"कस्टमर ने प्राइस पूछी, आपने बताई, और वो सीन करके गायब? सुनो."},
+  {"type":"points","title":"फक्त price पाठवू नका","points":["1. Price + त्यात काय मिळेल","2. एक खरा photo पाठवा","3. शेवटी एक प्रश्न विचारा"],"voice":"सिर्फ़ प्राइस मत भेजो. क्या मिलेगा बताओ, फोटो भेजो, और आखिर में एक सवाल पूछो."},
+  {"type":"points","title":"Follow-up: AI ला सांगा","points":["'Customer ने price विचारली'","'एक दिवस reply नाही'","'प्रेमळ मराठी, 2 ओळी'"],"voice":"अगले दिन एक फॉलो अप. एआई को पूरी बात बताओ, और दो लाइन का प्यारा मैसेज लिखवाओ."},
+  {"type":"product","title":"Business AI Prompt Pack","image":"assets/kaamkit/prompt-pack.png","price":"₹149","mrp":"₹399","bullets":["300 ready prompts: WhatsApp, offers","18 business types + 12 सण"],"url":"kaamkit.in","voice":"ऐसे तीन सौ रेडी प्रॉम्प्ट मैंने एक पैक में रखे हैं, सिर्फ़ एक सौ उनचास रुपये."},
+  {"type":"cta","line1":"kaamkit.in","line2":"UPI payment • Email वर download","line3":"Follow @kaamkit_in","button":"आजच घ्या","voice":"काम किट डॉट इन पर जाओ, और फॉलो करो काम किट."}
+ ]
+}
