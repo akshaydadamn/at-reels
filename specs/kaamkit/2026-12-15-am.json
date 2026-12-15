@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-15-am",
+ "kind": "kaamkit",
+ "brand": "KAAMKIT",
+ "tag": "kaamkit.in  •  Digital Kits",
+ "footer": "kaamkit.in • UPI payment • Email वर download",
+ "theme": {"bg": [14, 30, 52], "accent": [255, 183, 3], "panel": [28, 50, 80]},
+ "topic": "GST bill chukla, customer ne parat pathavla? Bill var 3 must-have gosti (GSTIN, serial bill no, HSN+rate) + CGST/SGST vs IGST (Excel Kit)",
+ "scenes": [
+  {"type":"hook","lines":["GST बिल चुकलं,","ग्राहकाने परत पाठवलं?"],"sub":"Ek galti, aur payment atak gaya","voice":"जीएसटी बिल में गलती, और ग्राहक ने बिल वापस भेज दिया? पेमेंट भी अटक गया?"},
+  {"type":"points","title":"बिलावर हे 3 तपासा","points":["1. दोघांचा GSTIN बरोबर?","2. Bill नंबर क्रमाने, तारीख","3. HSN code आणि GST rate"],"voice":"तीन चीज़ें चेक करो. दोनों का जीएसटी नंबर, बिल नंबर क्रम से, और एच एस एन कोड."},
+  {"type":"points","title":"CGST, SGST की IGST?","points":["राज्यातच विक्री: CGST + SGST","दुसऱ्या राज्यात: IGST","उदा. 18% = 9% + 9%"],"voice":"अपने राज्य में बेचा, तो सी जीएसटी और एस जीएसटी. दूसरे राज्य में, आई जीएसटी."},
+  {"type":"product","title":"दुकान हिशोब Excel Kit","image":"assets/kaamkit/excel-kit.png","price":"₹199","mrp":"₹499","bullets":["GST bill format तयार","Stock, उधारी, daily हिशोब"],"url":"kaamkit.in","voice":"मेरी एक्सेल किट में जीएसटी बिल का फॉर्मेट तैयार है. सिर्फ़ एक सौ निन्यानवे रुपये."},
+  {"type":"cta","line1":"kaamkit.in","line2":"UPI payment • Email वर download","line3":"Follow @kaamkit_in","button":"आजच घ्या","voice":"काम किट डॉट इन पर जाओ, और फॉलो करो काम किट."}
+ ]
+}
