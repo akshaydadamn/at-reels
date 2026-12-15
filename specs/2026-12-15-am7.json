@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-15-am7",
+ "kind": "promo",
+ "style": "glass",
+ "topic": "Overtrading out of boredom - manual trader takes random trades inside a sideways range vs AI Agent saying NO TRADE / WAIT until the breakout + retest rule matches",
+ "tag": "AI AGENT  •  NO OVERTRADING",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": ["Bore झालं म्हणून", "trade घेतला?"],
+   "sub": "Overtrading ची सुरुवात इथूनच",
+   "voice": "क्या आप भी बोर होकर ट्रेड ले लेते हो?"
+  },
+  {
+   "type": "chart",
+   "pattern": "breakout_down",
+   "seed": 31,
+   "title": "Range मध्ये थांबा",
+   "sub": "Breakout + retest नंतरच setup",
+   "note": "Setup नाही = NO TRADE",
+   "labels": {"range": "Sideways range", "retest": "Retest"},
+   "voice": "साइडवेज़ मार्केट में मैं बार बार एंट्री लेता था. एजेंट यहाँ रुकता है."
+  },
+  {
+   "type": "signal",
+   "title": "WAIT पण एक decision आहे",
+   "card": {
+    "symbol": "XAUUSD",
+    "side": "WAIT",
+    "rows": [["Structure", "Sideways"], ["Confirm", "अजून नाही"], ["Decision", "NO TRADE"]],
+    "footer": "AI Agent • Gold / BTC / ETH / Oil"
+   },
+   "voice": "सेटअप नहीं बना, तो एजेंट का जवाब सीधा है. नो ट्रेड."
+  },
+  {
+   "type": "points",
+   "title": "Manual vs AI Agent",
+   "points": [
+    "Manual: bore झालो की entry",
+    "AI Agent: rule match तरच signal",
+    "Manual: lot size random",
+    "AI Agent: risk आधीच fix"
+   ],
+   "voice": "लॉस तो होते हैं, पर एजेंट बोर होकर ट्रेड नहीं करता, और रिस्क तय रहता है."
+  },
+  {
+   "type": "cta",
+   "line1": "algoattrading.com",
+   "line2": "कमी trades, clear rules",
+   "line3": "Follow @tradar_akshay",
+   "button": "FOLLOW करा",
+   "voice": "अल्गो ए टी ट्रेडिंग डॉट कॉम पर देखो, और फॉलो करो ट्रेडर अक्षय."
+  }
+ ]
+}
