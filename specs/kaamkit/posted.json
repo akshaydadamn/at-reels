@@ -76,5 +76,14 @@
   "voice": "stock",
   "voice_error": "at-voice repo not attached to this scheduled task (add_repo unavailable; GitHub 403: repository access not enabled for this session)",
   "posted_ist": "2026-12-15 08:49"
+ },
+ {
+  "id": "2026-12-15-pm",
+  "product": "AI Prompt Pack",
+  "topic": "Customer ne WhatsApp var price vicharli, mag seen karun gayab? Reply madhe 3 gosti + AI follow-up message (Prompt Pack, story)",
+  "media_id": "17988766713137132",
+  "voice": "stock",
+  "voice_error": "at-voice repo not attached to this scheduled task (add_repo unavailable; GitHub 403: repository access not enabled for this session)",
+  "posted_ist": "2026-12-15 19:48"
  }
 ]
