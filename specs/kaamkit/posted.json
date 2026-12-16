@@ -85,5 +85,14 @@
   "voice": "stock",
   "voice_error": "at-voice repo not attached to this scheduled task (add_repo unavailable; GitHub 403: repository access not enabled for this session)",
   "posted_ist": "2026-12-15 19:48"
+ },
+ {
+  "id": "2026-12-16-am",
+  "product": "AI Prompt Pack",
+  "topic": "'Best quality, best price' caption koni vachat nahi: boring caption before/after - 3 fixes + AI prompt (Prompt Pack)",
+  "media_id": "18161138023481596",
+  "voice": "stock",
+  "voice_error": "add_repo tool unavailable in this scheduled session; at-voice not attached, so setup_voice.sh/clone not run",
+  "posted_ist": "2026-12-16 08:50"
  }
 ]
