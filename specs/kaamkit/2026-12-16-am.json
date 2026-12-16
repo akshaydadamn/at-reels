@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-16-am",
+ "kind": "kaamkit",
+ "brand": "KAAMKIT",
+ "tag": "kaamkit.in  •  Digital Kits",
+ "footer": "kaamkit.in • UPI payment • Email वर download",
+ "theme": {"bg": [14, 30, 52], "accent": [255, 183, 3], "panel": [28, 50, 80]},
+ "topic": "'Best quality, best price' caption koni vachat nahi: boring caption before/after - 3 fixes + AI prompt (Prompt Pack)",
+ "scenes": [
+  {"type":"hook","lines":["'Best Quality, Best Price'","हा caption कोण वाचतं?"],"sub":"Post daali, par koi ruka hi nahi?","voice":"बेस्ट क्वालिटी, बेस्ट प्राइस. सच बताओ, ये कैप्शन कौन पढ़ता है?"},
+  {"type":"points","title":"Caption मध्ये 3 बदल करा","points":["1. पहिली ओळ: ग्राहकाचा प्रश्न","2. एकच product, एकच फायदा","3. शेवटी: 'WhatsApp करा'"],"voice":"पहली लाइन में कस्टमर का सवाल. फिर एक प्रोडक्ट, एक फायदा. आखिर में, व्हाट्सऐप करो."},
+  {"type":"points","title":"उदाहरण: Bakery","points":["आधी: 'Best cakes available'","नंतर: 'उद्या birthday आहे?","Cake ठरला का? WhatsApp करा'"],"voice":"बेकरी वाले, बेस्ट केक्स मत लिखो. लिखो, कल बर्थडे है? केक तय हुआ क्या?"},
+  {"type":"product","title":"Business AI Prompt Pack","image":"assets/kaamkit/prompt-pack.png","price":"₹149","mrp":"₹399","bullets":["300 ready prompts: captions, reels","18 business types + 12 सण"],"url":"kaamkit.in","voice":"ऐसे कैप्शन एआई से लिखवाने के तीन सौ रेडी प्रॉम्प्ट, सिर्फ़ एक सौ उनचास रुपये."},
+  {"type":"cta","line1":"kaamkit.in","line2":"UPI payment • Email वर download","line3":"Follow @kaamkit_in","button":"आजच घ्या","voice":"काम किट डॉट इन पर जाओ, और फॉलो करो काम किट."}
+ ]
+}
