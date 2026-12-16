@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-16-am7",
+ "kind": "promo",
+ "style": "glass",
+ "topic": "Moving the stop loss mid-trade - manual trader pushes SL further away hoping price comes back (small loss becomes big) vs AI Agent signal with SL fixed at the structure before entry",
+ "tag": "AI AGENT  •  FIXED SL",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": ["SL जवळ आला की", "मागे सरकवता?"],
+   "sub": "ही सवय महागात पडते",
+   "voice": "स्टॉप लॉस पास आते ही, क्या आप भी उसे पीछे खिसका देते हो?"
+  },
+  {
+   "type": "signal",
+   "title": "SL entry च्या आधी",
+   "card": {
+    "symbol": "BTCUSD",
+    "side": "BUY",
+    "rows": [["Entry", "Zone + confirm"], ["SL", "Structure खाली"], ["Risk", "आधीच ठरलेला"]],
+    "footer": "AI Agent • Gold / BTC / ETH / Oil"
+   },
+   "voice": "एजेंट के सिग्नल में स्टॉप लॉस एंट्री से पहले ही तय होता है."
+  },
+  {
+   "type": "points",
+   "title": "Manual vs AI Agent",
+   "points": [
+    "Manual: \"परत येईल\" ची आशा",
+    "AI Agent: आशा नाही, rule",
+    "Manual: छोटा loss मोठा होतो",
+    "AI Agent: SL hit = idea चुकली"
+   ],
+   "voice": "मैं उम्मीद में स्टॉप लॉस हटाता था, और छोटा लॉस बड़ा हो जाता था."
+  },
+  {
+   "type": "chart",
+   "pattern": "fvg_up",
+   "seed": 47,
+   "title": "SL कुठे असतो?",
+   "sub": "Zone च्या खाली, मनाने नाही",
+   "note": "SL hit पण होतो, risk मात्र fix",
+   "labels": {"fvg": "Zone", "tap": "SL खाली"},
+   "voice": "स्टॉप लॉस हिट भी होता है, ये सच है. पर रिस्क पहले से पता होता है."
+  },
+  {
+   "type": "cta",
+   "line1": "algoattrading.com",
+   "line2": "SL ठरला, मग entry",
+   "line3": "Follow @tradar_akshay",
+   "button": "FOLLOW करा",
+   "voice": "अल्गो ए टी ट्रेडिंग डॉट कॉम पर देखो, और फॉलो करो ट्रेडर अक्षय."
+  }
+ ]
+}
