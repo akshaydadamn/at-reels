@@ -130,5 +130,15 @@
   "voice": "owner",
   "style": "glass",
   "posted_ist": "2026-12-15 06:58"
+ },
+ {
+  "id": "2026-12-16-am7",
+  "kind": "promo",
+  "topic": "Moving the stop loss mid-trade - manual trader pushes SL further away hoping price comes back (small loss becomes big) vs AI Agent signal with SL fixed at the structure before entry",
+  "media_id": "18146483785618213",
+  "youtube_id": null,
+  "voice": "owner",
+  "style": "glass",
+  "posted_ist": "2026-12-16 06:57"
  }
 ]
