@@ -140,5 +140,15 @@
   "voice": "owner",
   "style": "glass",
   "posted_ist": "2026-12-16 06:57"
+ },
+ {
+  "id": "2026-12-18-am7",
+  "kind": "promo",
+  "topic": "Decision log vs memory - manual trader forgets why he entered last week's trade and repeats the same mistake vs AI Agent keeping a written log of every decision (reason, SL, TP, also NO TRADE) to review on Sunday",
+  "media_id": "18138464047681111",
+  "youtube_id": "wbD82PM6y_g",
+  "voice": "owner",
+  "style": "glass",
+  "posted_ist": "2026-12-18 07:00"
  }
 ]
