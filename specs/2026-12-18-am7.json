@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-18-am7",
+ "kind": "promo",
+ "style": "glass",
+ "topic": "Decision log vs memory - manual trader forgets why he entered last week's trade and repeats the same mistake vs AI Agent keeping a written log of every decision (reason, SL, TP, also NO TRADE) to review on Sunday",
+ "tag": "AI AGENT  •  DECISION LOG",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": ["मागचा trade", "का घेतला होता?"],
+   "sub": "आठवत नाही? Problem इथेच आहे",
+   "voice": "पिछले हफ्ते का ट्रेड क्यों लिया था, याद है?"
+  },
+  {
+   "type": "chart",
+   "pattern": "sweep_down",
+   "seed": 58,
+   "title": "प्रत्येक entry मागे कारण",
+   "sub": "Sweep झाला, मग structure बदलला",
+   "note": "कारण log मध्ये लिहिलेलं",
+   "labels": {"level": "Equal Highs", "sweep": "Sweep", "choch": "CHoCH"},
+   "voice": "एजेंट हर फैसले की वजह लिखता है. कौन सा लेवल, कौन सा कन्फर्मेशन."
+  },
+  {
+   "type": "points",
+   "title": "Memory vs Log",
+   "points": [
+    "Manual: कारण विसरून जातो",
+    "AI Agent: कारण log मध्ये",
+    "Manual: तीच चूक पुन्हा",
+    "AI Agent: review करता येतो"
+   ],
+   "voice": "मैं वजह भूल जाता था, और वही गलती फिर से करता था."
+  },
+  {
+   "type": "signal",
+   "title": "Log मध्ये काय दिसतं?",
+   "card": {
+    "symbol": "ETHUSD",
+    "side": "SELL",
+    "rows": [["कारण", "Sweep + CHoCH"], ["SL / TP", "Entry आधी fix"], ["Review", "रविवारी"]],
+    "footer": "AI Agent • Gold / BTC / ETH / Oil"
+   },
+   "voice": "लॉस तो होते हैं. पर लॉग देखकर पता चलता है, कि नियम क्या था."
+  },
+  {
+   "type": "cta",
+   "line1": "algoattrading.com",
+   "line2": "आठवण नाही, record ठेवा",
+   "line3": "Follow @tradar_akshay",
+   "button": "FOLLOW करा",
+   "voice": "अल्गो ए टी ट्रेडिंग डॉट कॉम पर देखो, और फॉलो करो ट्रेडर अक्षय."
+  }
+ ]
+}
