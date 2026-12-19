@@ -103,5 +103,14 @@
   "voice": "stock",
   "voice_error": "add_repo tool unavailable in this scheduled session; at-voice not attached (clone asked for credentials), so setup_voice.sh/clone not run",
   "posted_ist": "2026-12-19 08:52"
+ },
+ {
+  "id": "2026-12-19-pm",
+  "product": "Job Ready Kit",
+  "topic": "Fresher la experience nahi, resume madhe kay lihu? Khali jagi 3 gosti (college project, gharcha/part-time kaam, skills with proof) + ek line before/after (Job Ready Kit, story)",
+  "media_id": "18400848574225794",
+  "voice": "stock",
+  "voice_error": "add_repo tool unavailable in this scheduled session; at-voice not attached, so setup_voice.sh/clone not run",
+  "posted_ist": "2026-12-19 19:55"
  }
 ]
