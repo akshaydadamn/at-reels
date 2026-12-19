@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-19-pm",
+ "kind": "kaamkit",
+ "brand": "KAAMKIT",
+ "tag": "kaamkit.in  •  Digital Kits",
+ "footer": "kaamkit.in • UPI payment • Email वर download",
+ "theme": {"bg": [14, 30, 52], "accent": [255, 183, 3], "panel": [28, 50, 80]},
+ "topic": "Fresher la experience nahi, resume madhe kay lihu? Khali jagi 3 gosti (college project, gharcha/part-time kaam, skills with proof) + ek line before/after (Job Ready Kit, story)",
+ "scenes": [
+  {"type":"hook","lines":["Experience नाही...","resume मध्ये काय लिहू?"],"sub":"रात के 11 बजे, खाली resume के सामने","voice":"रात के ग्यारह बजे, सामने खाली रिज़्यूमे. एक्सपीरियंस ही नहीं है, तो लिखूँ क्या?"},
+  {"type":"points","title":"या 3 गोष्टी लिहा","points":["College project","घरचं दुकान / part-time काम","Skills: Excel, Tally, typing"],"voice":"रुको, तुम्हारे पास बहुत कुछ है. कॉलेज प्रोजेक्ट, घर की दुकान का काम, और तुम्हारी स्किल्स."},
+  {"type":"points","title":"“मदत केली” नको, असं लिहा","points":["रोजचं billing सांभाळलं","Stock ची नोंद ठेवली","रोज ग्राहकांशी बोललो"],"voice":"दुकान में मदद की, ऐसा मत लिखो. लिखो, रोज़ की बिलिंग संभाली, स्टॉक का हिसाब रखा."},
+  {"type":"product","title":"Job Ready Kit","image":"assets/kaamkit/job-ready-kit.png","price":"₹99","mrp":"₹299","bullets":["10 Word resume templates + Marathi guide","100 interview Q&A + Hindi tips"],"url":"kaamkit.in","voice":"मेरे जॉब रेडी किट में दस रिज़्यूमे टेम्पलेट, और सौ इंटरव्यू सवाल जवाब हैं, सिर्फ़ निन्यानवे रुपये."},
+  {"type":"cta","line1":"kaamkit.in","line2":"UPI payment • Email वर download","line3":"Follow @kaamkit_in","button":"आजच घ्या","voice":"आज रात ही रिज़्यूमे बना डालो. काम किट डॉट इन पर जाओ, और फॉलो करो काम किट."}
+ ]
+}
