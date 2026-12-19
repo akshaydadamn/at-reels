@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-19-am7",
+ "kind": "promo",
+ "style": "glass",
+ "topic": "Exiting early out of fear - manual trader closes the trade on the first small pullback because of one red candle vs AI Agent plan where SL, TP and the invalidation level are written before entry",
+ "tag": "AI AGENT  •  EXIT PLAN",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": ["एक लाल candle", "आणि trade बंद?"],
+   "sub": "Exit plan होता, की फक्त भीती?",
+   "voice": "एक लाल कैंडल दिखी, और डर के मारे ट्रेड बंद कर दिया?"
+  },
+  {
+   "type": "points",
+   "title": "भीती vs Plan",
+   "points": [
+    "Manual: pullback दिसला, घाबरलो",
+    "AI Agent: pullback आधीच plan मध्ये",
+    "Manual: exit मूड वर",
+    "AI Agent: exit फक्त SL किंवा TP"
+   ],
+   "voice": "मैं हर छोटे पुलबैक पर घबराता था. एजेंट का एग्ज़िट पहले से लिखा होता है."
+  },
+  {
+   "type": "chart",
+   "pattern": "bos_up",
+   "seed": 73,
+   "title": "Pullback = reversal नाही",
+   "sub": "Structure तुटलं का? ते आधी बघा",
+   "note": "Level तुटला तरच idea चुकली",
+   "labels": {"bos": "BOS"},
+   "voice": "पुलबैक और रिवर्सल अलग हैं. एजेंट कैंडल का रंग नहीं, स्ट्रक्चर देखता है."
+  },
+  {
+   "type": "signal",
+   "title": "Exit आधी, entry नंतर",
+   "card": {
+    "symbol": "USOIL",
+    "side": "BUY",
+    "rows": [["SL", "Structure खाली"], ["TP", "पुढची liquidity"], ["मध्ये काय?", "Plan बदलत नाही"]],
+    "footer": "AI Agent • Gold / BTC / ETH / Oil"
+   },
+   "voice": "लॉस तब भी होते हैं. पर रिस्क तय रहता है, और फैसला डर से नहीं होता."
+  },
+  {
+   "type": "cta",
+   "line1": "algoattrading.com",
+   "line2": "भीती नाही, plan follow करा",
+   "line3": "Follow @tradar_akshay",
+   "button": "FOLLOW करा",
+   "voice": "अल्गो ए टी ट्रेडिंग डॉट कॉम पर देखो, और फॉलो करो ट्रेडर अक्षय."
+  }
+ ]
+}
