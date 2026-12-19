@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-19-am",
+ "kind": "kaamkit",
+ "brand": "KAAMKIT",
+ "tag": "kaamkit.in  •  Digital Kits",
+ "footer": "kaamkit.in • UPI payment • Email वर download",
+ "theme": {"bg": [14, 30, 52], "accent": [255, 183, 3], "panel": [28, 50, 80]},
+ "topic": "ChatGPT chi Marathi pustaki/robot sarkhi vatate? 3 fixes: 'boli Marathi' sanga, swatachi juni post sample dya, kathin shabd band kara + before/after Salon (Prompt Pack)",
+ "scenes": [
+  {"type":"hook","lines":["ChatGPT ची मराठी","पुस्तकी वाटते?"],"sub":"Post padhkar lagta hai robot ne likha!","voice":"चैट जी पी टी की मराठी पोस्ट, रोबोट जैसी लगती है? तीन चीज़ें बदलो."},
+  {"type":"points","title":"AI ला हे 3 सांगा","points":["1. 'रोजच्या बोली मराठीत लिही'","2. तुमची जुनी post sample द्या","3. 'कठीण शब्द नको, 4 ओळी'"],"voice":"बोलो, रोज़ की मराठी में लिखो. अपनी पुरानी पोस्ट दिखाओ. और कठिन शब्द मना करो."},
+  {"type":"points","title":"उदाहरण: Salon","points":["आधी: 'केशकर्तन सेवा उपलब्ध'","नंतर: 'लग्नाला जायचंय?","Haircut आजच करून घ्या!'"],"voice":"सैलून वाले, केशकर्तन सेवा मत लिखो. लिखो, शादी में जाना है? हेयरकट आज ही करवा लो."},
+  {"type":"product","title":"Business AI Prompt Pack","image":"assets/kaamkit/prompt-pack.png","price":"₹149","mrp":"₹399","bullets":["300 ready prompts: post, WhatsApp, reels","18 business types + 12 सण"],"url":"kaamkit.in","voice":"मैंने तीन सौ रेडी प्रॉम्प्ट का पैक बनाया है, सिर्फ़ एक सौ उनचास रुपये में."},
+  {"type":"cta","line1":"kaamkit.in","line2":"UPI payment • Email वर download","line3":"Follow @kaamkit_in","button":"आजच घ्या","voice":"काम किट डॉट इन पर जाओ, और फॉलो करो काम किट."}
+ ]
+}
