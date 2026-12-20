@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-20-am",
+ "kind": "kaamkit",
+ "brand": "KAAMKIT",
+ "tag": "kaamkit.in  •  Digital Kits",
+ "footer": "kaamkit.in • UPI payment • Email वर download",
+ "theme": {"bg": [14, 30, 52], "accent": [255, 183, 3], "panel": [28, 50, 80]},
+ "topic": "2027 madhe job pan, side business pan? Navin varshacha weekly plan: job sathi 3 savayi + side business sathi 3 savayi (Starter Bundle, New Year angle)",
+ "scenes": [
+  {"type":"hook","lines":["2027 मध्ये job पण,","side business पण?"],"sub":"Dono chahiye? Toh yeh simple plan banao","voice":"नए साल में जॉब भी चाहिए, और साइड बिज़नेस भी? ये प्लान सुनो!"},
+  {"type":"points","title":"Job साठी","points":["रविवारी resume update करा","रोज 5 योग्य jobs ला apply","रोज 2 interview उत्तरं बोला"],"voice":"रविवार को रिज़्यूमे अपडेट करो. रोज़ पाँच सही जॉब्स, और दो जवाब बोलकर प्रैक्टिस."},
+  {"type":"points","title":"Side business साठी","points":["धंद्याचे पैसे वेगळे ठेवा","विक्री + खर्च रोज लिहा","आठवड्याला 3 posts करा"],"voice":"धंधे का पैसा अलग रखो. बिक्री और खर्च रोज़ लिखो, हफ्ते में तीन पोस्ट करो."},
+  {"type":"product","title":"KaamKit Starter Bundle","image":"assets/kaamkit/starter-bundle.png","price":"₹349","mrp":"₹447","bullets":["Resume + Excel हिशोब + AI prompts","तिन्ही kits एकत्र, ₹98 ची बचत"],"url":"kaamkit.in","voice":"इसके लिए मेरा स्टार्टर बंडल है. तीनों किट्स, सिर्फ़ तीन सौ उनचास रुपये में."},
+  {"type":"cta","line1":"kaamkit.in","line2":"UPI payment • Email वर download","line3":"Follow @kaamkit_in","button":"आजच घ्या","voice":"काम किट डॉट इन पर जाओ, और फॉलो करो काम किट."}
+ ]
+}
