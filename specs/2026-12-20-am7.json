@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-20-am7",
+ "kind": "promo",
+ "style": "glass",
+ "topic": "Confirmation bias - manual trader decides BUY first and then only looks for reasons that support it vs AI Agent checking the BUY side and the SELL side with the same rules, and saying WAIT when they do not agree",
+ "tag": "AI AGENT  •  NO BIAS",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": ["आधी BUY ठरवता,", "मग कारण शोधता?"],
+   "sub": "Chart नाही, मन trade करतंय",
+   "voice": "पहले बाय सोच लिया, और फिर चार्ट में वजह ढूंढी?"
+  },
+  {
+   "type": "chart",
+   "pattern": "ob_down",
+   "seed": 86,
+   "title": "मला फक्त BUY दिसत होता",
+   "sub": "पण structure खाली जात होतं",
+   "note": "Chart ने आधीच सांगितलं होतं",
+   "labels": {"ob": "Supply zone", "tap": "Retest"},
+   "voice": "मुझे सिर्फ बाय दिख रहा था. पर स्ट्रक्चर तो नीचे जा रहा था."
+  },
+  {
+   "type": "signal",
+   "title": "दोन्ही बाजू check",
+   "card": {
+    "symbol": "XAUUSD",
+    "side": "WAIT",
+    "rows": [["BUY बाजू", "Rules check"], ["SELL बाजू", "तेच rules"], ["एकमत नाही?", "NO TRADE"]],
+    "footer": "AI Agent • Gold / BTC / ETH / Oil"
+   },
+   "voice": "एजेंट बाय और सेल, दोनों तरफ एक जैसे नियम से देखता है."
+  },
+  {
+   "type": "points",
+   "title": "आवड vs Rules",
+   "points": [
+    "Manual: आवडती बाजू आधी",
+    "AI Agent: दोन्ही बाजू समान",
+    "Manual: उलट signal दुर्लक्षित",
+    "AI Agent: उलट signal = WAIT"
+   ],
+   "voice": "लॉस तो फिर भी होते हैं. पर फैसला नियम से होता है, पसंद से नहीं."
+  },
+  {
+   "type": "cta",
+   "line1": "algoattrading.com",
+   "line2": "आधी chart, मग मत",
+   "line3": "Follow @tradar_akshay",
+   "button": "FOLLOW करा",
+   "voice": "अल्गो ए टी ट्रेडिंग डॉट कॉम पर देखो, और फॉलो करो ट्रेडर अक्षय."
+  }
+ ]
+}
