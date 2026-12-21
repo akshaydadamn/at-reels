@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-21-am",
+ "kind": "kaamkit",
+ "brand": "KAAMKIT",
+ "tag": "kaamkit.in  •  Digital Kits",
+ "footer": "kaamkit.in • UPI payment • Email वर download",
+ "theme": {"bg": [14, 30, 52], "accent": [255, 183, 3], "panel": [28, 50, 80]},
+ "topic": "HR ne vicharla 'Salary expectation kiti?' - fresher sathi 3 steps (market range baghun ja, ek number nahi range sanga, in-hand ki CTC vichara) + ready answer (Job Ready Kit)",
+ "scenes": [
+  {"type":"hook","lines":["“Salary किती हवी?”","HR ला काय सांगाल?"],"sub":"Fresher यहीं पर अटक जाते हैं","voice":"एच आर ने पूछा, सैलरी कितनी चाहिए? और तुम एकदम चुप? ये सुनो!"},
+  {"type":"points","title":"या 3 गोष्टी करा","points":["आधी त्या role चा पगार शोधा","एक आकडा नको, range सांगा","In-hand की CTC? विचारा"],"voice":"पहले उस रोल की सैलरी पता करो. एक नंबर नहीं, रेंज बताओ. और इन हैंड कितना, ये ज़रूर पूछो."},
+  {"type":"points","title":"असं उत्तर द्या","points":["“या role ची range पाहिली आहे”","“त्या range मध्ये मी तयार आहे”","“शिकायची संधी महत्त्वाची”"],"voice":"बोलो, मैंने इस रोल की रेंज देखी है, उसमें मैं तैयार हूँ. सीखने का मौका भी ज़रूरी है."},
+  {"type":"product","title":"Job Ready Kit","image":"assets/kaamkit/job-ready-kit.png","price":"₹99","mrp":"₹299","bullets":["100 interview Q&A + Hindi tips","10 Word resume templates + Marathi guide"],"url":"kaamkit.in","voice":"मेरे जॉब रेडी किट में सौ इंटरव्यू सवाल जवाब, और दस रिज़्यूमे टेम्पलेट हैं, सिर्फ़ निन्यानवे रुपये."},
+  {"type":"cta","line1":"kaamkit.in","line2":"UPI payment • Email वर download","line3":"Follow @kaamkit_in","button":"आजच घ्या","voice":"इंटरव्यू से पहले तैयारी करो. काम किट डॉट इन पर जाओ, और फॉलो करो काम किट."}
+ ]
+}
