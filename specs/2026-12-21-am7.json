@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-21-am7",
+ "kind": "promo",
+ "style": "glass",
+ "topic": "Strategy hopping - manual trader changes strategy/indicator after two SL hits and never learns what works vs AI Agent running the same written checklist (structure, zone, confirmation) on every chart, before and after a loss",
+ "tag": "AI AGENT  •  SAME RULES",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": ["दोन SL hit,", "strategy बदलली?"],
+   "sub": "दर आठवड्याला नवीन indicator?",
+   "voice": "दो स्टॉप लॉस लगे, और पूरी स्ट्रैटेजी ही बदल दी?"
+  },
+  {
+   "type": "signal",
+   "title": "रोज तीच checklist",
+   "card": {
+    "symbol": "BTCUSD",
+    "side": "BUY",
+    "rows": [["Structure", "दिशा काय?"], ["Zone", "Price कुठे?"], ["Confirm", "Candle close"]],
+    "footer": "AI Agent • Gold / BTC / ETH / Oil"
+   },
+   "voice": "एजेंट की चेकलिस्ट रोज वही रहती है. स्ट्रक्चर, ज़ोन, कन्फर्मेशन."
+  },
+  {
+   "type": "chart",
+   "pattern": "fvg_up",
+   "seed": 97,
+   "title": "Loss नंतरही तोच rule",
+   "sub": "Gap मध्ये परत येऊ द्या, मग entry",
+   "note": "Setup नाही? मग trade नाही",
+   "labels": {"fvg": "FVG zone"},
+   "voice": "पिछला ट्रेड लॉस में गया हो, तब भी अगला ट्रेड उसी नियम से देखा जाता है."
+  },
+  {
+   "type": "points",
+   "title": "बदल vs सातत्य",
+   "points": [
+    "Manual: loss झाला, नवीन strategy",
+    "AI Agent: loss नंतरही तेच rules",
+    "Manual: चूक कुठे, कळत नाही",
+    "AI Agent: risk fix, review सोपा"
+   ],
+   "voice": "लॉस तो एजेंट में भी होते हैं. पर नियम एक हो, तभी गलती समझ आती है."
+  },
+  {
+   "type": "cta",
+   "line1": "algoattrading.com",
+   "line2": "Strategy नाही, सवय बदला",
+   "line3": "Follow @tradar_akshay",
+   "button": "FOLLOW करा",
+   "voice": "अल्गो ए टी ट्रेडिंग डॉट कॉम पर देखो, और फॉलो करो ट्रेडर अक्षय."
+  }
+ ]
+}
