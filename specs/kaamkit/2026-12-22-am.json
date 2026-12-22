@@ -1,0 +1,16 @@
+{
+ "id": "2026-12-22-am",
+ "kind": "kaamkit",
+ "brand": "KAAMKIT",
+ "tag": "kaamkit.in  •  Digital Kits",
+ "footer": "kaamkit.in • UPI payment • Email वर download",
+ "theme": {"bg": [14, 30, 52], "accent": [255, 183, 3], "panel": [28, 50, 80]},
+ "topic": "Mahinyacha khara nafa kiti? Vikri = nafa nahi - 3 steps (kharedi kimmat vaja kara, bhade/light/pagar kharch, swatacha pagar pan dhara) + simple formula (Excel Kit)",
+ "scenes": [
+  {"type":"hook","lines":["महिन्याला विक्री भरपूर…","पण खरा नफा किती?"],"sub":"Sale को ही profit समझते हो?","voice":"महीने में बिक्री तो अच्छी है, पर असली मुनाफ़ा कितना? पता है?"},
+  {"type":"points","title":"खरा नफा: 3 steps","points":["विक्रीतून माल खरेदी वजा करा","भाडं, लाईट, पगार वजा करा","स्वतःचा पगारही खर्चात धरा"],"voice":"पहले बिक्री में से माल की खरीद घटाओ. फिर किराया, बिजली, पगार घटाओ. और अपनी सैलरी भी खर्च में गिनो."},
+  {"type":"points","title":"सोपं formula","points":["विक्री − खरेदी = कमाई","कमाई − खर्च = खरा नफा","दर महिन्याला एकाच दिवशी पहा"],"voice":"बिक्री माइनस खरीद, फिर माइनस खर्च, यही असली मुनाफ़ा. हर महीने एक ही दिन चेक करो."},
+  {"type":"product","title":"दुकान हिशोब Excel Kit","image":"assets/kaamkit/excel-kit.png","price":"₹199","mrp":"₹499","bullets":["Daily हिशोब + Monthly report आपोआप","GST bill, stock, उधारी एकाच file मध्ये"],"url":"kaamkit.in","voice":"मेरी एक्सेल किट में रोज़ का हिसाब, मंथली रिपोर्ट, जी एस टी बिल और उधारी, सब एक फ़ाइल में. सिर्फ़ एक सौ निन्यानवे."},
+  {"type":"cta","line1":"kaamkit.in","line2":"UPI payment • Email वर download","line3":"Follow @kaamkit_in","button":"आजच घ्या","voice":"अपना असली मुनाफ़ा जानो. काम किट डॉट इन पर जाओ, और फॉलो करो काम किट."}
+ ]
+}
