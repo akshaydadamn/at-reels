@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-22-am7",
+ "kind": "promo",
+ "style": "glass",
+ "topic": "Averaging down - manual trader adds more lots to a losing trade hoping for a bounce (one loss becomes a big one) vs AI Agent: one planned entry, SL fixed before entry, never adding to a losing position",
+ "tag": "AI AGENT  •  NO AVERAGING",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Loss मध्ये आहात,",
+    "तरी lot वाढवता?"
+   ],
+   "sub": "Averaging = छोटा loss मोठा",
+   "voice": "ट्रेड लॉस में है, और आप लॉट और बढ़ा देते हो?"
+  },
+  {
+   "type": "points",
+   "title": "Averaging vs Plan",
+   "points": [
+    "Manual: खाली गेलं, अजून BUY",
+    "AI Agent: एकच entry, plan नुसार",
+    "Manual: SL नाही, फक्त आशा",
+    "AI Agent: SL आधीच fix"
+   ],
+   "voice": "मैं भी गिरते प्राइस पर बार बार बाय करता था. एजेंट एक ही एंट्री लेता है."
+  },
+  {
+   "type": "chart",
+   "pattern": "bos_down",
+   "seed": 113,
+   "title": "Structure तुटलं, तरी add?",
+   "sub": "BOS म्हणजे plan चुकला",
+   "note": "SL hit = trade संपला",
+   "labels": {
+    "bos": "BOS",
+    "level": "Support"
+   },
+   "voice": "स्ट्रक्चर टूटा, स्टॉप लॉस लगा, ट्रेड खत्म. लॉस छोटा, रिस्क तय."
+  },
+  {
+   "type": "cta",
+   "line1": "algoattrading.com",
+   "line2": "Loss होतो, पण risk fix",
+   "line3": "Follow @tradar_akshay",
+   "button": "FOLLOW करा",
+   "voice": "अल्गो ए टी ट्रेडिंग डॉट कॉम पर देखो, और फॉलो करो ट्रेडर अक्षय."
+  }
+ ]
+}
