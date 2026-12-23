@@ -1,0 +1,55 @@
+{
+ "id": "2026-12-23-am7",
+ "kind": "promo",
+ "style": "glass",
+ "topic": "Chasing a missed move - manual trader sees a big candle already gone and jumps in late, far from the zone, with a wide or no SL vs AI Agent entering only at the planned zone, and if price never returns: missed setup = skip, no chase",
+ "tag": "AI AGENT  •  NO CHASING",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": ["Move निकल गया,", "तरी उडी मारता?"],
+   "sub": "उशिरा entry = लांब SL",
+   "voice": "मूव निकल चुका, और फिर भी पीछे से कूद पड़ते हो?"
+  },
+  {
+   "type": "chart",
+   "pattern": "ob_up",
+   "seed": 131,
+   "title": "Entry zone इथे होती",
+   "sub": "वरती पकडलं तर SL खूप लांब",
+   "note": "Zone वर परत आला तरच entry",
+   "labels": {"ob": "Demand zone", "tap": "Retest"},
+   "voice": "मैं ऊपर से पकड़ता था. एंट्री दूर, स्टॉप लॉस भी बहुत दूर."
+  },
+  {
+   "type": "points",
+   "title": "पाठलाग vs Plan",
+   "points": [
+    "Manual: मोठी candle पाहून entry",
+    "AI Agent: फक्त zone वर entry",
+    "Manual: SL लांब किंवा नाहीच",
+    "AI Agent: SL, TP entry आधी"
+   ],
+   "voice": "एजेंट सिर्फ तय ज़ोन पर एंट्री देखता है. स्टॉप लॉस पहले से तय."
+  },
+  {
+   "type": "signal",
+   "title": "Price परत नाही आला?",
+   "card": {
+    "symbol": "ETHUSD",
+    "side": "WAIT",
+    "rows": [["Zone", "अजून दूर"], ["Chase?", "नाही"], ["Missed", "पुढचा setup"]],
+    "footer": "AI Agent • Gold / BTC / ETH / Oil"
+   },
+   "voice": "प्राइस वापस नहीं आया, तो सेटअप छोड़ दो. लॉस होते हैं, पर रिस्क तय."
+  },
+  {
+   "type": "cta",
+   "line1": "algoattrading.com",
+   "line2": "Missed trade, loss नाही",
+   "line3": "Follow @tradar_akshay",
+   "button": "FOLLOW करा",
+   "voice": "अल्गो ए टी ट्रेडिंग डॉट कॉम पर देखो, और फॉलो करो ट्रेडर अक्षय."
+  }
+ ]
+}
