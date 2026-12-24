@@ -1,0 +1,74 @@
+{
+ "id": "2026-12-24-am7",
+ "kind": "promo",
+ "style": "glass",
+ "topic": "Overconfidence after a winning streak - manual trader doubles or triples the lot size after 3 wins (greed) and one SL wipes out the week vs AI Agent keeping the same fixed risk per trade after wins and after losses",
+ "tag": "AI AGENT  •  SAME RISK",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "3 trade जिंकले,",
+    "मग lot double?"
+   ],
+   "sub": "Winning streak = सगळ्यात मोठा trap",
+   "voice": "लगातार तीन ट्रेड सही गए, तो क्या आप लॉट डबल कर देते हो?"
+  },
+  {
+   "type": "points",
+   "title": "Streak नंतर काय बदलतं?",
+   "points": [
+    "Manual: confidence वाढला, lot 3x",
+    "AI Agent: risk तोच, प्रत्येक trade",
+    "Manual: एक SL, आठवडा गेला",
+    "AI Agent: lot size SL वरून"
+   ],
+   "voice": "मैं भी जीत के बाद लॉट बढ़ा देता था. फिर एक स्टॉप लॉस, और पूरा हफ्ता गया."
+  },
+  {
+   "type": "signal",
+   "title": "प्रत्येक signal, same risk",
+   "card": {
+    "symbol": "XAUUSD",
+    "side": "SELL",
+    "rows": [
+     [
+      "Risk",
+      "Fixed %"
+     ],
+     [
+      "Lot",
+      "SL वरून"
+     ],
+     [
+      "Win / Loss",
+      "तोच risk"
+     ]
+    ],
+    "footer": "AI Agent • Gold / BTC / ETH / Oil"
+   },
+   "voice": "एजेंट जीत के बाद भी, हार के बाद भी, हर ट्रेड पर वही रिस्क रखता है."
+  },
+  {
+   "type": "chart",
+   "pattern": "sweep_down",
+   "seed": 147,
+   "title": "Loss येतोच, पण छोटा",
+   "sub": "Sweep नंतरच entry, SL आधी",
+   "note": "Fixed risk = एक loss, छोटा loss",
+   "labels": {
+    "level": "Equal Highs",
+    "sweep": "Sweep"
+   },
+   "voice": "लॉस तो आएगा ही. पर रिस्क तय हो, तो एक लॉस छोटा ही रहता है."
+  },
+  {
+   "type": "cta",
+   "line1": "algoattrading.com",
+   "line2": "Greed नाही, rule",
+   "line3": "Follow @tradar_akshay",
+   "button": "FOLLOW करा",
+   "voice": "अल्गो ए टी ट्रेडिंग डॉट कॉम पर देखो, और फॉलो करो ट्रेडर अक्षय."
+  }
+ ]
+}
