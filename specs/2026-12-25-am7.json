@@ -1,0 +1,60 @@
+{
+ "id": "2026-12-25-am7",
+ "kind": "promo",
+ "style": "glass",
+ "topic": "Freezing after losses - manual trader gets scared after two SL hits and skips the next valid setup (then watches it run without him) vs AI Agent taking the next setup only if the same rules match, with the same fixed risk - no fear, no hesitation",
+ "tag": "AI AGENT  •  NEXT SETUP",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "2 SL नंतर",
+    "trade घ्यायला भीती?"
+   ],
+   "sub": "Fear मुळे valid setup पण skip होतो",
+   "voice": "दो स्टॉप लॉस के बाद, अगला ट्रेड लेने में डर लगता है?"
+  },
+  {
+   "type": "chart",
+   "pattern": "breakout_up",
+   "seed": 225,
+   "title": "Setup आला, पण हात थांबला",
+   "sub": "Breakout + retest, rule match",
+   "note": "Manual: skip | AI Agent: rule check",
+   "labels": {
+    "range": "Range",
+    "retest": "Retest"
+   },
+   "voice": "मेरे साथ ऐसा होता था. सेटअप बना, पर डर से मैंने छोड़ दिया."
+  },
+  {
+   "type": "points",
+   "title": "Loss नंतर काय होतं?",
+   "points": [
+    "Manual: भीती, setup skip",
+    "AI Agent: तेच rules, पुन्हा check",
+    "Manual: मग late entry, SL नाही",
+    "AI Agent: same fixed risk, SL आधी"
+   ],
+   "voice": "एजेंट पिछले लॉस को याद करके डरता नहीं. वही नियम, वही रिस्क."
+  },
+  {
+   "type": "points",
+   "title": "Honest गोष्ट",
+   "points": [
+    "Loss AI Agent ला पण येतो",
+    "Risk प्रत्येक trade ला fixed",
+    "Rule match नाही = WAIT"
+   ],
+   "voice": "लॉस एजेंट को भी आते हैं. फर्क ये है कि फैसला नियम से होता है."
+  },
+  {
+   "type": "cta",
+   "line1": "algoattrading.com",
+   "line2": "भीती नाही, rule",
+   "line3": "Follow @tradar_akshay",
+   "button": "FOLLOW करा",
+   "voice": "अल्गो ए टी ट्रेडिंग डॉट कॉम पर देखो, और फॉलो करो ट्रेडर अक्षय."
+  }
+ ]
+}
