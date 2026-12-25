@@ -216,5 +216,16 @@
   "voice": "owner",
   "style": "glass",
   "posted_ist": "2026-12-24 07:10"
+ },
+ {
+  "id": "2026-12-25-am7",
+  "kind": "promo",
+  "topic": "Freezing after losses - manual trader gets scared after two SL hits and skips the next valid setup (then watches it run without him) vs AI Agent taking the next setup only if the same rules match, with the same fixed risk - no fear, no hesitation",
+  "media_id": null,
+  "instagram_error": "Windsor: Account 17841441076267770 is not available (only kaamkit_in configured)",
+  "youtube_id": "LlVZ0_g_vZ4",
+  "voice": "owner",
+  "style": "glass",
+  "posted_ist": "2026-12-25 07:05"
  }
 ]
