@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-26-am7",
+ "kind": "promo",
+ "style": "glass",
+ "topic": "Blindly following group tips - manual trader enters on a Telegram/WhatsApp 'BUY now' message with no reason, no SL and no idea when to exit vs AI Agent where every setup shows its reason (structure, zone, confirmation) plus SL and TP before entry, so you know why and where you are wrong",
+ "tag": "AI AGENT  •  REASON + SL",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "Group मधला tip",
+    "बघून trade घेता?"
+   ],
+   "sub": "Reason माहीत नाही, SL पण नाही",
+   "voice": "किसी ग्रुप का मैसेज देखकर सीधा ट्रेड ले लेते हो?"
+  },
+  {
+   "type": "points",
+   "title": "Tip vs AI Agent",
+   "points": [
+    "Manual: \"BUY now\" - का? माहीत नाही",
+    "AI Agent: structure + zone + confirm",
+    "Manual: SL कुठे? कोणी सांगितलं नाही",
+    "AI Agent: SL आणि TP entry आधीच"
+   ],
+   "voice": "मैंने भी पहले ऐसे टिप्स पर ट्रेड किए. ना वजह पता थी, ना स्टॉप लॉस."
+  },
+  {
+   "type": "chart",
+   "pattern": "bos_down",
+   "seed": 1226,
+   "title": "Agent आधी कारण दाखवतो",
+   "sub": "Structure break, मग retest",
+   "note": "Reason दिसला तरच setup",
+   "labels": {
+    "bos": "BOS",
+    "retest": "Retest"
+   },
+   "voice": "एजेंट पहले दिखाता है, सेटअप क्यों बना. स्ट्रक्चर, ज़ोन, कन्फर्मेशन."
+  },
+  {
+   "type": "signal",
+   "title": "प्रत्येक setup असा येतो",
+   "card": {
+    "symbol": "XAUUSD",
+    "side": "SELL",
+    "rows": [
+     ["Reason", "BOS + retest"],
+     ["Entry", "zone मध्ये"],
+     ["SL", "structure वर"],
+     ["TP", "आधीच ठरलेला"]
+    ]
+   },
+   "sub": "Sample format - not a trade call",
+   "voice": "हर सेटअप के साथ स्टॉप लॉस और टारगेट पहले से. लॉस आया तो भी रिस्क तय."
+  },
+  {
+   "type": "cta",
+   "line1": "algoattrading.com",
+   "line2": "Tip नाही, कारण बघा",
+   "line3": "Follow @tradar_akshay",
+   "button": "FOLLOW करा",
+   "voice": "अल्गो ए टी ट्रेडिंग डॉट कॉम पर देखो, और फॉलो करो ट्रेडर अक्षय."
+  }
+ ]
+}
