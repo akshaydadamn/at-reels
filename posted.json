@@ -237,5 +237,15 @@
   "voice": "owner",
   "style": "glass",
   "posted_ist": "2026-12-26 07:04"
+ },
+ {
+  "id": "2026-12-27-am7",
+  "kind": "promo",
+  "topic": "Greed at the target - manual trader sees price near TP, removes or moves the TP further hoping for more, and price comes back to SL vs AI Agent plan where TP is written before entry and the exit follows the plan, no matter how the candle looks",
+  "media_id": "18393698275233690",
+  "youtube_id": "VccQ_h3_cmI",
+  "voice": "owner",
+  "style": "glass",
+  "posted_ist": "2026-12-27 06:53"
  }
 ]
