@@ -1,0 +1,50 @@
+{
+ "id": "2026-12-27-am7",
+ "kind": "promo",
+ "style": "glass",
+ "topic": "Greed at the target - manual trader sees price near TP, removes or moves the TP further hoping for more, and price comes back to SL vs AI Agent plan where TP is written before entry and the exit follows the plan, no matter how the candle looks",
+ "tag": "AI AGENT  •  TP PLAN",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "TP जवळ आला,",
+    "आणि TP हटवला?"
+   ],
+   "sub": "Greed मुळे trade परत SL ला",
+   "voice": "टारगेट के पास आकर टारगेट हटा दिया? फिर क्या हुआ?"
+  },
+  {
+   "type": "chart",
+   "pattern": "fvg_down",
+   "seed": 1227,
+   "title": "Plan entry आधीच ठरलेला",
+   "sub": "Gap मध्ये entry, TP खाली fixed",
+   "note": "TP आला = exit",
+   "labels": {
+    "fvg": "FVG",
+    "tap": "Entry zone"
+   },
+   "voice": "एजेंट का टारगेट एंट्री से पहले तय होता है. लॉस आए, तो भी रिस्क तय."
+  },
+  {
+   "type": "points",
+   "title": "Manual vs AI Agent",
+   "points": [
+    "Manual: \"अजून थोडा जाईल\" - TP हटवला",
+    "AI Agent: TP entry आधीच fixed",
+    "Manual: candle बघून plan बदलला",
+    "AI Agent: plan तोच, exit तोच"
+   ],
+   "voice": "मैंने भी लालच में टारगेट बढ़ाया, और ट्रेड वापस स्टॉप लॉस पर गया."
+  },
+  {
+   "type": "cta",
+   "line1": "algoattrading.com",
+   "line2": "Loss येतो, पण risk fixed",
+   "line3": "Follow @tradar_akshay",
+   "button": "FOLLOW करा",
+   "voice": "अल्गो ए टी ट्रेडिंग डॉट कॉम पर देखो, और फॉलो करो ट्रेडर अक्षय."
+  }
+ ]
+}
