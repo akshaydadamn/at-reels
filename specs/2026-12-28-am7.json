@@ -1,0 +1,66 @@
+{
+ "id": "2026-12-28-am7",
+ "kind": "promo",
+ "style": "glass",
+ "topic": "Trading tired late at night - after a full workday the manual trader trades BTC at 2 AM half-asleep, reads the wrong timeframe and types the wrong lot size vs AI Agent running the same checklist (structure, zone, confirmation, SL/TP, fixed risk) at 2 AM exactly like at 10 AM, so you can sleep",
+ "tag": "AI AGENT  •  NIGHT CHECK",
+ "scenes": [
+  {
+   "type": "hook",
+   "lines": [
+    "रात्री 2 वाजता",
+    "झोपेत trade?"
+   ],
+   "sub": "थकलेल्या डोक्याने चुका होतात",
+   "voice": "रात के दो बजे, आधी नींद में ट्रेड लेते हो?"
+  },
+  {
+   "type": "signal",
+   "title": "रात्री 2 ला पण same checklist",
+   "card": {
+    "symbol": "BTCUSD",
+    "side": "BUY",
+    "rows": [
+     ["Check", "H4 + H1 + M15"],
+     ["Entry", "zone मध्ये"],
+     ["SL", "entry आधी"],
+     ["Risk", "fixed, तोच"]
+    ]
+   },
+   "sub": "Sample format - not a trade call",
+   "voice": "एजेंट रात के दो बजे भी वही चेकलिस्ट चलाता है, जो सुबह दस बजे."
+  },
+  {
+   "type": "chart",
+   "pattern": "fvg_up",
+   "seed": 1228,
+   "title": "Rule match झाला तरच",
+   "sub": "Gap मध्ये retest, SL खाली fixed",
+   "note": "नाही तर WAIT",
+   "labels": {
+    "fvg": "FVG",
+    "tap": "Entry zone"
+   },
+   "voice": "रूल मैच हुआ तो ही सेटअप. लॉस भी आ सकता है, पर रिस्क तय."
+  },
+  {
+   "type": "points",
+   "title": "Manual vs AI Agent",
+   "points": [
+    "Manual: झोपेत चुकीचा timeframe",
+    "AI Agent: H4, H1, M15 एकत्र check",
+    "Manual: थकून चुकीची lot size",
+    "AI Agent: प्रत्येक trade same risk"
+   ],
+   "voice": "मैंने भी थक कर गलत लॉट डाला था. अब मैं सोता हूँ."
+  },
+  {
+   "type": "cta",
+   "line1": "algoattrading.com",
+   "line2": "तुम्ही झोपा, rules जागे",
+   "line3": "Follow @tradar_akshay",
+   "button": "FOLLOW करा",
+   "voice": "अल्गो ए टी ट्रेडिंग डॉट कॉम पर देखो, और फॉलो करो ट्रेडर अक्षय."
+  }
+ ]
+}
