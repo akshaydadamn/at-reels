@@ -257,5 +257,17 @@
   "voice": "owner",
   "style": "glass",
   "posted_ist": "2026-12-28 06:59"
+ },
+ {
+  "id": "2026-12-28-collab-ai-agent",
+  "kind": "manual",
+  "topic": "Akshay's own video: AI Agent live dashboard (in car, tablet), collab invite to @attradingalgo",
+  "media_id": "18104872529535793",
+  "youtube_id": null,
+  "voice": "akshay-real",
+  "collaborators": [
+   "attradingalgo"
+  ],
+  "posted_ist": "2026-12-28 17:00"
  }
 ]
