@@ -247,5 +247,15 @@
   "voice": "owner",
   "style": "glass",
   "posted_ist": "2026-12-27 06:53"
+ },
+ {
+  "id": "2026-12-28-am7",
+  "kind": "promo",
+  "topic": "Trading tired late at night - after a full workday the manual trader trades BTC at 2 AM half-asleep, reads the wrong timeframe and types the wrong lot size vs AI Agent running the same checklist (structure, zone, confirmation, SL/TP, fixed risk) at 2 AM exactly like at 10 AM, so you can sleep",
+  "media_id": "17880809733637457",
+  "youtube_id": "m7AxhG-PthA",
+  "voice": "owner",
+  "style": "glass",
+  "posted_ist": "2026-12-28 06:59"
  }
 ]
