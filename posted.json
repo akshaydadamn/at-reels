@@ -365,5 +365,17 @@
       "attradingalgo"
     ],
     "posted_ist": "2027-01-01T19:00:00+05:30"
+  },
+  {
+    "id": "2027-01-02-collab-reel10",
+    "kind": "manual",
+    "topic": "मराठी माणूस मागे नाही",
+    "media_id": "18007130051810134",
+    "youtube_id": null,
+    "voice": "akshay-real",
+    "collaborators": [
+      "attradingalgo"
+    ],
+    "posted_ist": "2027-01-02T07:00:00+05:30"
   }
 ]
